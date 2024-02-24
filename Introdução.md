@@ -6,20 +6,28 @@
 
 ## 3. Estudo de Produtos de Software para Referência no Desenvolvimento do Nosso Produto
 
-### Software de Gerenciamento de Prontuário Eletrônico de Pacientes (PEP):
+**Solução de Assinatura Eletrônica e Proteção de Dados pela Eval:**
 
-   - **Descrição:** Este tipo de software é amplamente utilizado em ambientes clínicos para gerenciar informações de pacientes, incluindo histórico médico, diagnósticos, prescrições, e outros dados relevantes.
-   - **Exemplos no Mercado:** Epic Systems (EpicCare), Cerner Corporation (Cerner Millennium), Allscripts (Sunrise Clinical Manager), entre outros.
-   - **Recursos Relevantes:** Interface de usuário intuitiva, capacidade de integração com sistemas de saúde existentes, funcionalidades de análise de dados e relatórios.
+**Descrição:**
+A Eval oferece soluções especializadas em assinatura eletrônica e proteção de dados, direcionadas para atender setores como saúde, financeiro, educação e indústria.
 
-### Plataformas de Telemedicina:
+**Exemplos no Mercado:**
+MADICS Sign.
 
-   - **Descrição:** Essas plataformas permitem a comunicação remota entre médicos e pacientes, possibilitando consultas virtuais, monitoramento de saúde à distância e compartilhamento de informações médicas de forma segura.
-   - **Exemplos no Mercado:** Doxy.me, Zoom for Healthcare, Amwell, entre outros.
-   - **Recursos Relevantes:** Videoconferência segura, recursos de compartilhamento de tela, integração com sistemas de prontuário eletrônico, conformidade com regulamentações de privacidade de dados.
+**Recursos Relevantes:**
 
-### Aplicativos de Monitoramento de Sintomas e Autocuidado:
+- **Assinatura Eletrônica Híbrida:**
+  Integra diversos certificados para garantir autenticidade e segurança.
 
-   - **Descrição:** Esses aplicativos permitem que os pacientes registrem seus sintomas, acompanhem sua saúde e recebam orientações personalizadas de autocuidado.
-   - **Exemplos no Mercado:** Ada Health, HealthTap, Buoy Health, entre outros.
-   - **Recursos Relevantes:** Avaliação de sintomas baseada em IA, orientações de autocuidado, integração com dispositivos de monitoramento de saúde, interface amigável para o usuário.
+- **Integração ao Prontuário Eletrônico do Paciente (PEP):**
+  Eliminação do papel em processos médicos, como receitas e atestados.
+
+- **Conformidade com Regulamentações:**
+  Atende padrões regulatórios como SBIS, ITI, PCI DSS e LGPD.
+
+- **Redução de Custos Operacionais:**
+  Contribui para a eficiência operacional, eliminando processos em papel e otimizando fluxos de trabalho.
+
+- **Proteção de Dados Sensíveis:**
+  Foco na segurança da informação e na proteção de dados sensíveis dos pacientes.
+Fonte https://eval.digital/saude/
