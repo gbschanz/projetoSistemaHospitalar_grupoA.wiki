@@ -24,6 +24,7 @@ Com o acesso a informações mais completas sobre os pacientes, erros médicos s
 --Melhor comunicação entra setores do hospital
 Com um sistema unificado, vários setores do hospital se comunicarão diretamente. Envio de prontuários, exames e diagnósticos dos pacientes serão agilizados.
 
-
+--Fonte
+https://sindsaude.org.br/noticias/na-midia/sistema-fora-do-ar-complica-atendimento-de-pacientes-nos-hospitais/
 
 
