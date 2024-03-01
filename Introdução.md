@@ -1,18 +1,28 @@
-
-### Definição da Área de Domínio do Projeto:
-O projeto visa desenvolver um sistema hospitalar, destinado ao uso pelos médicos durante o atendimento. Esta interface possibilitará uma gestão mais eficiente das informações clínicas dos pacientes, permitindo que os médicos, após a identificação de possíveis sintomas, realizem o encaminhamento para áreas especializadas dentro do hospital.
-
 ### Justificativa da Escolha do Projeto:
-Escolhemos este projeto, pois está relacionado com o nosso tema do TCC que se tratará de implementar novas tecnologias para agilizar o diagnóstico de doenças.
+#### Contexto:
+1. A demanda por soluções tecnológicas no setor da saúde está em ascensão (Organização Mundial da Saúde (OMS), 2019), visando aprimorar os processos de diagnóstico e tratamento de doenças.
+2. A digitalização dos processos clínicos é uma tendência mundial (Healthcare Information and Management Systems Society (HIMSS), 2020), impulsionada pela necessidade de otimizar recursos e aumentar a segurança dos dados dos pacientes.
 
-### Estudo de Produtos de Software para Referência no Desenvolvimento do Nosso Produto
+#### Referências:
+
+### Objetivo:
+Contribuir para a modernização e eficiência dos serviços de saúde, alinhando-se com as demandas atuais do mercado e com as diretrizes de transformação digital no setor da saúde.
+
+### Reuso no Projeto:
+#### Níveis de Reuso:
+1. Conceito
+#### Conceito:
+Reutilizaremos o conceito da plataforma MADICS Sign para desenvolver nosso projeto de software. A plataforma abrange conceitos de relatórios médicos de forma facilitada em um sistema, centralização das informações dos pacientes e validade jurídica de documentos digitais.
+
+### Estudo de Produtos de Software para Referência:
 #### Solução de Assinatura Eletrônica e Proteção de Dados pela Eval:
-- **Descrição:** A Eval oferece soluções especializadas em assinatura eletrônica e proteção de dados, direcionadas para atender setores como saúde, financeiro, educação e indústria.
-- **Exemplos no Mercado:** MADICS Sign.
-- **Recursos Relevantes:**
-    - Assinatura Eletrônica Híbrida: Integra diversos certificados para garantir autenticidade e segurança.
-    - Integração ao Prontuário Eletrônico do Paciente (PEP): Eliminação do papel em processos médicos, como receitas e atestados.
-    - Conformidade com Regulamentações: Atende padrões regulatórios como SBIS, ITI, PCI DSS e LGPD.
-    - Redução de Custos Operacionais: Contribui para a eficiência operacional, eliminando processos em papel e otimizando fluxos de trabalho.
-    - Proteção de Dados Sensíveis: Foco na segurança da informação e na proteção de dados sensíveis dos pacientes.
-**Fonte:** [Eval Digital](https://eval.digital/saude/)
+#### Descrição:
+Oferece soluções especializadas em assinatura eletrônica e proteção de dados, direcionadas para setores como saúde, financeiro, educação e indústria.
+#### Exemplos no Mercado:
+- MADICS Sign.
+#### Recursos Relevantes:
+1. Assinatura Eletrônica Híbrida.
+2. Integração ao Prontuário Eletrônico do Paciente (PEP).
+3. Conformidade com Regulamentações.
+4. Redução de Custos Operacionais.
+5. Proteção de Dados Sensíveis.
