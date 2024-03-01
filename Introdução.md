@@ -26,3 +26,9 @@ Oferece soluções especializadas em assinatura eletrônica e proteção de dado
 3. Conformidade com Regulamentações.
 4. Redução de Custos Operacionais.
 5. Proteção de Dados Sensíveis.
+
+
+- [Tecnologia Aplicada à Saúde](https://fia.com.br/blog/tecnologia-aplicada-a-saude/)
+- [Solução de Assinatura Eletrônica e Proteção de Dados pela Eval](https://eval.digital/saude/)
+- [Os Desafios para Obter o Selo Hospital Digital](https://mahospitalar.com.br/os-desafios-para-obter-o-selo-hospital-digital/)
+
