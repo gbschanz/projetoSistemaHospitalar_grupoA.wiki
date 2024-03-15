@@ -1,3 +1,6 @@
+
+![TObe-Página-2 drawio](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/102989290/037d8f8f-e36f-4980-93a8-ae536cebeda5)
+
 ### UC001 - Logar
 
 **Identificação:** UC001 - Logar  
