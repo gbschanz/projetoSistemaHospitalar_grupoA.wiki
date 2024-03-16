@@ -1,4 +1,4 @@
-![image](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/57364626/81da4b9e-92c5-4cbc-81ed-4984875f5c84)
+![image](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/57364626/16aea7c6-4c58-4a92-b7e8-6c2d1643b9c7)
 
 
 ## Por que estamos desenvolvendo este sistema?
