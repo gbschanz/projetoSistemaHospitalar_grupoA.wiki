@@ -60,10 +60,6 @@ O PGCS será monitorado e revisado periodicamente pelo gerente e seu desenvolved
 
 O PGCS é essencial para garantir a qualidade e confiabilidade do software. Deve ser seguido por toda a equipe de desenvolvimento.
 
-## Referências
-
-- Organização Mundial da Saúde (OMS): [link](https://www.who.int/)
-- Healthcare Information and Management Systems Society (HIMSS): [link](https://www.himss.org/)
 
 ## Observações
 
