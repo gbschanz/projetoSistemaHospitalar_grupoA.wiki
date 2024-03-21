@@ -1,5 +1,7 @@
 
-![TObe-Página-2 drawio](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/102989290/037d8f8f-e36f-4980-93a8-ae536cebeda5)
+![TObe-Página-2](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/102989290/4bcad15d-b8c4-4095-9301-ff28535f7182)
+
+
 
 ## UC001 - Logar no Sistema
 **Função:** Permitir que médicos, atendentes e supervisores façam login no sistema MedTech.  
