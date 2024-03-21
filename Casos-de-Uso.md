@@ -1,72 +1,178 @@
 
 ![TObe-Página-2 drawio](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/102989290/037d8f8f-e36f-4980-93a8-ae536cebeda5)
 
-### UC001 - Logar
+## UC001 - Logar no Sistema
+**Função:** Permitir que médicos, atendentes e supervisores façam login no sistema MedTech.  
+**Atores:** Médico, Atendente, Supervisor  
+**Pré-Condição:** N/A  
+**Pós-Condição:** O ator é autenticado no sistema MedTech.
 
-**Identificação:** UC001 - Logar  
-**Função:** Permitir que o médico faça login na plataforma para acessar os recursos disponíveis.  
-**Atores:** Médico  
-**Pré-Condição:** O médico possui uma conta registrada na plataforma  
-**Pós-Condição:** O médico é autenticado e redirecionado para a interface principal da plataforma.  
-
-#### Fluxo Principal  
-1. O médico acessa a página de login da plataforma.
-2. O sistema solicita que o médico insira suas credenciais (nome de usuário e senha).
-3. O médico insere suas credenciais e confirma.
-4. O sistema verifica as credenciais e autentica o médico.
-5. O sistema redireciona o médico para a interface principal da plataforma.
+**Fluxo Principal:**
+1. O ator acessa a página de login do sistema MedTech.
+2. O ator insere suas credenciais (nome de usuário e senha).
+3. O sistema verifica as credenciais e autentica o ator.
+4. O sistema redireciona o ator para a interface principal do sistema MedTech.
 
 ---
 
-### UC002 - Registrar Paciente
+## UC002 - Consultar Paciente
+**Função:** Permitir que atendentes consultem informações sobre pacientes no sistema MedTech.  
+**Atores:** Atendente  
+**Pré-Condição:** O atendente está autenticado no sistema MedTech.  
+**Pós-Condição:** O atendente acessa as informações do paciente consultado.
 
-**Identificação:** UC002 - Registrar Paciente  
-**Função:** Permitir que um médico registre um novo paciente no sistema.  
-**Atores:** Médico  
-**Pré-Condição:** O médico está autenticado na plataforma  
-**Pós-Condição:** O paciente é registrado com sucesso no sistema.  
+**Fluxo Principal:**
+1. O atendente acessa a funcionalidade de consulta de paciente na interface do sistema MedTech.
+2. O atendente busca pelo paciente utilizando critérios de pesquisa.
+3. O sistema exibe as informações do paciente consultado.
 
-#### Fluxo Principal  
-1. O médico acessa a funcionalidade de registro de pacientes na interface da plataforma.
-2. O médico preenche os campos obrigatórios do formulário de registro do paciente (por exemplo, nome, data de nascimento, sexo, contato).
-3. O médico confirma os detalhes inseridos.
+---
+
+## UC003 - Cadastrar Paciente
+**Função:** Permitir que atendentes cadastrem novos pacientes no sistema MedTech.  
+**Atores:** Atendente  
+**Pré-Condição:** O atendente está autenticado no sistema MedTech.  
+**Pós-Condição:** O paciente é cadastrado com sucesso no sistema MedTech.
+
+**Fluxo Principal:**
+1. O atendente acessa a funcionalidade de cadastro de paciente na interface do sistema MedTech.
+2. O atendente preenche o formulário de cadastro do paciente com as informações necessárias.
+3. O atendente confirma o cadastro do paciente.
 4. O sistema valida os dados do paciente.
-5. O sistema registra o paciente no sistema.
-6. O sistema exibe uma confirmação de registro bem-sucedido.
+5. O sistema registra o paciente no sistema MedTech.
 
 ---
 
-### UC003 - Realizar Exames Clínicos
-
-**Identificação:** UC003 - Realizar Exames Clínicos  
-**Função:** Permitir que um médico realize exames clínicos em um paciente no sistema  
+## UC004 - Cadastrar Exame
+**Função:** Permitir que médicos cadastrem novos exames para pacientes no sistema MedTech.  
 **Atores:** Médico  
-**Pré-Condição:** O médico está autenticado na plataforma e o paciente está registrado no sistema.  
-**Pós-Condição:** Os exames clínicos são realizados com sucesso no sistema e associados ao paciente.  
+**Pré-Condição:** O médico está autenticado no sistema MedTech.  
+**Pós-Condição:** O exame é cadastrado com sucesso no sistema MedTech e associado ao paciente.
 
-#### Fluxo Principal  
-1. O médico acessa a funcionalidade de realizar exames clínicos na interface da plataforma.
-2. O médico seleciona o paciente para o qual os exames clínicos serão realizados.
-3. O médico executa os exames clínicos necessários (por exemplo, exame físico, ausculta, avaliação visual).
-4. O médico registra os resultados dos exames clínicos realizados.
-5. O sistema associa os resultados dos exames clínicos ao paciente.
-6. O sistema exibe uma confirmação de realização bem-sucedida dos exames clínicos.
-
----
-
-### UC004 - Registrar Exame
-
-**Identificação:** UC004 - Registrar Exame  
-**Função:** Permitir que um médico registre um exame para um paciente no sistema.  
-**Atores:** Médico  
-**Pré-Condição:** O médico está autenticado na plataforma e o paciente está registrado no sistema.  
-**Pós-Condição:** O exame é registrado com sucesso no sistema e associado ao paciente.  
-
-#### Fluxo Principal  
-1. O médico acessa a funcionalidade de registro de exames na interface da plataforma.
-2. O médico seleciona o paciente para o qual o exame será registrado.
-3. O médico preenche os detalhes do exame (por exemplo, tipo de exame, data, resultados).
-4. O médico confirma os detalhes inseridos.
+**Fluxo Principal:**
+1. O médico acessa a funcionalidade de cadastro de exame na interface do sistema MedTech.
+2. O médico seleciona o paciente para o qual o exame será cadastrado.
+3. O médico preenche os detalhes do exame.
+4. O médico confirma o cadastro do exame.
 5. O sistema valida os dados do exame.
-6. O sistema registra o exame no sistema e associa-o ao paciente.
-7. O sistema exibe uma confirmação de registro bem-sucedido do exame.
+6. O sistema registra o exame no sistema MedTech e associa-o ao paciente.
+
+---
+
+## UC005 - Cadastrar Prontuário
+**Função:** Permitir que médicos cadastrem prontuários para pacientes no sistema MedTech.  
+**Atores:** Médico  
+**Pré-Condição:** O médico está autenticado no sistema MedTech.  
+**Pós-Condição:** O prontuário é cadastrado com sucesso no sistema MedTech e associado ao paciente.
+
+**Fluxo Principal:**
+1. O médico acessa a funcionalidade de cadastro de prontuário na interface do sistema MedTech.
+2. O médico seleciona o paciente para o qual o prontuário será cadastrado.
+3. O médico preenche os detalhes do prontuário.
+4. O médico confirma o cadastro do prontuário.
+5. O sistema valida os dados do prontuário.
+6. O sistema registra o prontuário no sistema MedTech e associa-o ao paciente.
+
+---
+
+## UC006 - Consultar Prontuário
+**Função:** Permitir que médicos consultem prontuários de pacientes no sistema MedTech.  
+**Atores:** Médico  
+**Pré-Condição:** O médico está autenticado no sistema MedTech.  
+**Pós-Condição:** O médico acessa as informações do prontuário consultado.
+
+**Fluxo Principal:**
+1. O médico acessa a funcionalidade de consulta de prontuário na interface do sistema MedTech.
+2. O médico busca pelo prontuário utilizando critérios de pesquisa.
+3. O sistema exibe as informações do prontuário consultado.
+
+---
+
+## UC007 - Consultar Exame
+**Função:** Permitir que médicos consultem resultados de exames de pacientes no sistema MedTech.  
+**Atores:** Médico  
+**Pré-Condição:** O médico está autenticado no sistema MedTech.  
+**Pós-Condição:** O médico acessa os resultados do exame consultado.
+
+**Fluxo Principal:**
+1. O médico acessa a funcionalidade de consulta de exame na interface do sistema MedTech.
+2. O médico busca pelo exame utilizando critérios de pesquisa.
+3. O sistema exibe os resultados do exame consultado.
+
+---
+
+## UC008 - Registrar Funcionário
+**Função:** Permitir que supervisores registrem novos funcionários no sistema MedTech.  
+**Atores:** Supervisor  
+**Pré-Condição:** O supervisor está autenticado no sistema MedTech.  
+**Pós-Condição:** O funcionário é registrado com sucesso no sistema MedTech.
+
+**Fluxo Principal:**
+1. O supervisor acessa a funcionalidade de registro de funcionário na interface do sistema MedTech.
+2. O supervisor preenche o formulário de cadastro do funcionário com as informações necessárias.
+3. O supervisor confirma o cadastro do funcionário.
+4. O sistema valida os dados do funcionário.
+5. O sistema registra o funcionário no sistema MedTech.
+
+---
+
+## UC009 - Registrar Consulta
+**Função:** Permitir que atendentes registrem consultas de pacientes no sistema MedTech.  
+**Atores:** Atendente  
+**Pré-Condição:** O atendente está autenticado no sistema MedTech.  
+**Pós-Condição:** A consulta é registrada com sucesso no sistema MedTech e associada ao paciente.
+
+**Fluxo Principal:**
+1. O atendente acessa a funcionalidade de registro de consulta na interface do sistema MedTech.
+2. O atendente seleciona o paciente para o qual a consulta será registrada.
+3. O atendente preenche os detalhes da consulta.
+4. O atendente confirma o registro da consulta.
+5. O sistema valida os dados da consulta.
+6. O sistema registra a consulta no sistema MedTech e associa-a ao paciente.
+
+---
+
+## UC010 - Controlar Estoque
+**Função:** Permitir que supervisores controlem o estoque de materiais médicos no sistema MedTech.  
+**Atores:** Supervisor  
+**Pré-Condição:** O supervisor está autenticado no sistema MedTech.  
+**Pós-Condição:** O estoque é atualizado com sucesso no sistema MedTech.
+
+**Fluxo Principal:**
+1. O supervisor acessa a funcionalidade de controle de estoque na interface do sistema MedTech.
+2. O supervisor verifica o status atual do estoque e as necessidades de reposição.
+3. O supervisor atualiza o estoque conforme necessário.
+4. O sistema registra as alterações no estoque.
+
+---
+
+## UC011 - Gerar Estatísticas
+**Função:** Permitir que supervisores gerem estatísticas a partir dos dados do sistema MedTech.  
+**Atores:** Supervisor  
+**Pré-Condição:** O supervisor está autenticado no sistema MedTech.  
+**Pós-Condição:** O supervisor acessa as estatísticas geradas a partir dos dados do sistema.
+
+**Fluxo Principal:**
+1. O supervisor acessa a funcionalidade de geração de estatísticas na interface do sistema MedTech.
+2. O supervisor define os parâmetros e critérios para a geração das estatísticas desejadas.
+3. O sistema processa os dados conforme os parâmetros definidos.
+4. O sistema apresenta as estatísticas geradas ao supervisor.
+
+---
+
+## UC012 - Registrar Consulta
+**Função:** Permitir que atendentes registrem consultas de pacientes no sistema MedTech.  
+**Atores:** Atendente  
+**Pré-Condição:** O atendente está autenticado no sistema MedTech.  
+**Pós-Condição:** A consulta é registrada com sucesso no sistema MedTech e associada ao paciente.
+
+**Fluxo Principal:**
+1. O atendente acessa a funcionalidade de registro de consulta na interface do sistema MedTech.
+2. O atendente seleciona o paciente para o qual a consulta será registrada.
+3. O atendente preenche os detalhes da consulta.
+4. O atendente confirma o registro da consulta.
+5. O sistema valida os dados da consulta.
+6. O sistema registra a consulta no sistema MedTech e associa-a ao paciente.
+
+---
+
