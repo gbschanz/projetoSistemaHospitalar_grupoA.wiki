@@ -159,20 +159,21 @@
 4. O sistema apresenta as estatísticas geradas ao supervisor.
 
 ---
-
-## UC012 - Registrar Consulta
-**Função:** Permitir que atendentes registrem consultas de pacientes no sistema MedTech.  
+## UC012 - Registrar Consulta Online
+**Função:** Permitir que atendentes registrem consultas online de pacientes no sistema MedTech.  
 **Atores:** Atendente  
 **Pré-Condição:** O atendente está autenticado no sistema MedTech.  
 **Pós-Condição:** A consulta é registrada com sucesso no sistema MedTech e associada ao paciente.
 
 **Fluxo Principal:**
-1. O atendente acessa a funcionalidade de registro de consulta na interface do sistema MedTech.
+1. O atendente acessa a funcionalidade de registro de consulta online na interface do sistema MedTech.
 2. O atendente seleciona o paciente para o qual a consulta será registrada.
-3. O atendente preenche os detalhes da consulta.
+3. O atendente preenche os detalhes da consulta online.
 4. O atendente confirma o registro da consulta.
 5. O sistema valida os dados da consulta.
 6. O sistema registra a consulta no sistema MedTech e associa-a ao paciente.
+
+
 
 ---
 
