@@ -1,5 +1,5 @@
 
-![image](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/57364626/cf31a5ea-ffd6-4fcd-bebf-acdea3f5cfe8)
+![image](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/57364626/a562303e-2631-47f6-af26-e26f7dcc1836)
 
 
 
