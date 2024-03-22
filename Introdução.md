@@ -31,4 +31,8 @@ Oferece soluções especializadas em assinatura eletrônica e proteção de dado
 - [Tecnologia Aplicada à Saúde](https://fia.com.br/blog/tecnologia-aplicada-a-saude/)
 - [Solução de Assinatura Eletrônica e Proteção de Dados pela Eval](https://eval.digital/saude/)
 - [Os Desafios para Obter o Selo Hospital Digital](https://mahospitalar.com.br/os-desafios-para-obter-o-selo-hospital-digital/)
+- [what-does-hospital-supervisor-do-skills-case-management-wfwbf](https://www.linkedin.com/advice/1/what-does-hospital-supervisor-do-skills-case-management-wfwbf?lang=pt&originalSubdomain=pt)
+
+
+
 
