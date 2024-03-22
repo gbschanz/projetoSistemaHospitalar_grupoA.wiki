@@ -1,8 +1,7 @@
-
+## Supervisor hospitalar
+https://www.linkedin.com/advice/1/what-does-hospital-supervisor-do-skills-case-management-wfwbf?lang=pt&originalSubdomain=pt
 ![TObe-Página-2](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/102989290/4bcad15d-b8c4-4095-9301-ff28535f7182)
 
-##Supervisor hospitalar
-https://www.linkedin.com/advice/1/what-does-hospital-supervisor-do-skills-case-management-wfwbf?lang=pt&originalSubdomain=pt
 
 ## UC001 - Logar no Sistema
 **Função:** Permitir que médicos, atendentes e supervisores façam login no sistema MedTech.  
