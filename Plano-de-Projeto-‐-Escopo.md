@@ -101,7 +101,41 @@
 - O supervisor deve ser capaz de selecionar parâmetros para a geração de estatísticas, como período de tempo, tipo de consulta, médico mais requisitado, etc.
 - O sistema deve processar os dados e apresentar as estatísticas de forma clara e compreensível.
 - O supervisor deve ser capaz de exportar as estatísticas geradas para análises adicionais, se necessário.
+### Backlog do Produto:
 
+1. **Autenticação de Usuários:**
+   - Permitir que médicos, atendentes e supervisores façam login no sistema MedTech.
+   - Prioridade: Alta
 
-![image](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/102989290/8975a466-4067-4ce7-ae94-11ee5b008713)
+2. **Cadastro de Pacientes:**
+   - Capacidade para os atendentes cadastrarem novos pacientes no sistema.
+   - Prioridade: Alta
+
+3. **Registro de Consultas:**
+   - Funcionalidade para atendentes registrarem consultas, associando pacientes e médicos.
+   - Prioridade: Alta
+
+4. **Consulta de Prontuários:**
+   - Possibilidade para médicos consultarem prontuários dos pacientes, incluindo histórico médico, alergias e medicamentos em uso.
+   - Prioridade: Média
+
+5. **Cadastro de Exames:**
+   - Permissão para médicos cadastrarem resultados de exames, associando-os aos pacientes correspondentes.
+   - Prioridade: Média
+
+6. **Consulta de Exames:**
+   - Capacidade para médicos consultarem resultados de exames dos pacientes.
+   - Prioridade: Média
+
+7. **Registro de Funcionários:**
+   - Funcionalidade para supervisores registrarem novos funcionários no sistema MedTech.
+   - Prioridade: Baixa
+
+8. **Controle de Estoque:**
+   - Possibilidade para supervisores controlarem o estoque de materiais médicos, registrando entradas e saídas.
+   - Prioridade: Baixa
+
+9. **Geração de Estatísticas:**
+   - Capacidade para supervisores gerarem estatísticas a partir dos dados do sistema, analisando o desempenho e tomando decisões estratégicas.
+   - Prioridade: Baixa
 
