@@ -2,7 +2,7 @@
 
 ### Operações Candidatas a Serviços a partir do Modelo de Processo To Be:
 
-1. **Autenticar Usuário (Logar no Sistema):**
+1. **Autenticar Usuário (Logar Sistema):**
    - Descrição: Processo de autenticação de médicos, atendentes e supervisores no sistema MedTech.
    - Ator Principal: Sistema MedTech
    - Entradas: Credenciais do usuário (nome de usuário e senha)
