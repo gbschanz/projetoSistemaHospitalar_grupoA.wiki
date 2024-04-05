@@ -1,9 +1,3 @@
-
-![image](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/102989290/27b33d81-489f-4183-b1ea-db0e0d0332db)
-
-![image](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/102989290/84107e38-1926-4ad7-8d5d-b13038b3d994)
-
-
 TO BE | CASOS DE USO
 -- | --
 Validar credencias do Funcionário | Validar as credenciais
@@ -22,6 +16,37 @@ Obter paciente pelo nome | Exibir resultados de exames
   | Registrar consulta
   | Registrar informações do estoque
   | Gerar estatísticas
+
+
+
+
+LISTA DE   CANDIDATAS DO SISTEMA
+--
+Validar as credenciais
+Exibir informações do paciente
+Validar dados do paciente
+Registrar paciente
+Validar dados do exame
+Registrar exame
+Validar dados do prontuário
+Registrar prontuário
+Exibir informações do   prontuário
+Exibir resultados de exames
+Validar dados do funcionário
+Registrar funcionário
+Validar dados da consulta
+Registrar consulta
+Registrar informações do   estoque
+Gerar estatísticas
+Obter quantidade de   medicamentos
+Exibir informações da consulta
+Obter paciente pelo nome
+
+
+
+</body>
+
+</html>
 
 
 
