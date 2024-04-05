@@ -21,25 +21,25 @@ Obter paciente pelo nome | Exibir resultados de exames
 
 LISTA DE   CANDIDATAS DO SISTEMA
 --
-|Validar as credenciais
-|Exibir informações do paciente
-|Validar dados do paciente
-|Registrar paciente
-|Validar dados do exame
-|Registrar exame
-|Validar dados do prontuário
-|Registrar prontuário
-|Exibir informações do   prontuário
-|Exibir resultados de exames
-|Validar dados do funcionário
-|Registrar funcionário
-|Validar dados da consulta
-|Registrar consulta
-|Registrar informações do   estoque
-|Gerar estatísticas
-|Obter quantidade de   medicamentos
-|Exibir informações da consulta
-|Obter paciente pelo nome
+| Validar as credenciais
+| Exibir informações do paciente
+| Validar dados do paciente
+| Registrar paciente
+| Validar dados do exame
+| Registrar exame
+| Validar dados do prontuário
+| Registrar prontuário
+| Exibir informações do   prontuário
+| Exibir resultados de exames
+| Validar dados do funcionário
+| Registrar funcionário
+| Validar dados da consulta
+| Registrar consulta
+| Registrar informações do   estoque
+| Gerar estatísticas
+| Obter quantidade de   medicamentos
+| Exibir informações da consulta
+| Obter paciente pelo nome
 
 
 
