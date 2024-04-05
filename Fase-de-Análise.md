@@ -1,7 +1,34 @@
 
-![image](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/102989290/f4609d05-6a1f-40c5-a885-bb9fb3ac4d81)
+![image](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/102989290/27b33d81-489f-4183-b1ea-db0e0d0332db)
 
-![image](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/102989290/9084b159-95e1-48b8-b8cd-361ad9eb4232)
+![image](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/102989290/84107e38-1926-4ad7-8d5d-b13038b3d994)
+
+
+TO BE | CASOS DE USO
+-- | --
+Validar credencias do Funcionário | Validar as credenciais
+Obter informações do prontuário do   paciente | Exibir informações do paciente
+Inserir informações de exame | Validar dados do paciente
+Inserir o paciente no sistema | Registrar paciente
+Obter paciente pelo nome | Validar dados do exame
+Obter dados de consultas | Registrar exame
+Definir equipe | Validar dados do prontuário
+Obter quantidade de medicamentos | Registrar prontuário
+Exibir informações da consulta | Exibir informações do prontuário
+Obter paciente pelo nome | Exibir resultados de exames
+  | Validar dados do funcionário
+  | Registrar funcionário
+  | Validar dados da consulta
+  | Registrar consulta
+  | Registrar informações do estoque
+  | Gerar estatísticas
+
+
+
+</body>
+
+</html>
+
 
 
 
