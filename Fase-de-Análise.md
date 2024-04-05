@@ -20,7 +20,7 @@ Obter paciente pelo nome | Exibir resultados de exames
 
 
 LISTA DE   CANDIDATAS DO SISTEMA
---
+| --
 | Validar as credenciais
 | Exibir informações do paciente
 | Validar dados do paciente
