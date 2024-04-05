@@ -1,4 +1,6 @@
 
+![image](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/102989290/f4609d05-6a1f-40c5-a885-bb9fb3ac4d81)
+
 
 ### Operações Candidatas a Serviços a partir do Modelo de Processo To Be:
 
