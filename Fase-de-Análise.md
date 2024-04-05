@@ -25,11 +25,6 @@ Obter paciente pelo nome | Exibir resultados de exames
 
 
 
-</body>
-
-</html>
-
-
 
 
 ### Operações Candidatas a Serviços a partir do Modelo de Processo To Be:
