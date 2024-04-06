@@ -21,9 +21,9 @@
 
 1. UC001 - Logar no Sistema:
    - Tipo de interação: Um usuário interagindo através de interface gráfica (3)
-   - Regras de Negócio: N/A (1)
-   - Entidades: N/A (1)
-   - Tipo de manipulação: N/A (1)
+   - Regras de Negócio: O usuário acessa o sistema (1)
+   - Entidades: Funcionário (1)
+   - Tipo de manipulação: Ler (3)
    - Descrição: Um ator (médico, atendente, supervisor) acessa a página de login do sistema MedTech, insere suas credenciais e é autenticado no sistema.
 
 2. UC002 - Consultar Paciente:
@@ -84,8 +84,8 @@
 
 10. UC010 - Controlar Estoque:
     - Tipo de interação: Um usuário interagindo através de interface gráfica (3)
-    - Regras de Negócio: Atualização do estoque de materiais médicos (2)
-    - Entidades: Material Médico (1)
+    - Regras de Negócio: Atualização do estoque de materiais médicos (1)
+    - Entidades: Tarefa  (1)
     - Tipo de manipulação: Atualizar (3)
     - Descrição: Um supervisor acessa a funcionalidade de controle de estoque, verifica o status atual do estoque e realiza atualizações conforme necessário.
 
