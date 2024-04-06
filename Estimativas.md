@@ -19,9 +19,9 @@ Aqui está a tabela atualizada com os coeficientes adicionados:
 | **Total**                                          | **33** | **12**    | **13**    | **18**       | **76**     |
 
 
-Calculo Custo de trabalho: $` 2 \times (70 \times (20 \times 48.6)) = R\$ 136.080`$
+Custo de trabalho: $` 2 \times (70 \times (20 \times 48.6)) = R\$ 136.080`$
 
-Para o prazo, considerando APENAS dias uteis $$\mathrm{simplificar\:}\frac{\left(20\cdot \:48.6\right)}{8}$$
+Para o prazo, considerando APENAS dias uteis $`\frac{\left(20\cdot \:48.6\right)}{8}`$
 
 
 
