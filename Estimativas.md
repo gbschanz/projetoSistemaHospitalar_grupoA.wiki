@@ -21,9 +21,9 @@ Aqui está a tabela atualizada com os coeficientes adicionados:
 
 Esforço: $` PUC \times Produtividade \rightarrow 48.6 \times 20 = 972 horas`$
 
-Prazo: $` \frac{Esforço}{Horas p/ dia \times Equipe} \rightarrow \frac{972}{8 \times 2} \approx 61 dias`$
+Prazo: $` \frac{Esforço}{\text{Horas p/ dia} \times Equipe} \rightarrow \frac{972}{8 \times 2} \approx 61 dias`$
 
-Custo: $` Esforço \times Valor p/ hora \rightarrow 972 \times 70 = R\$ 68.040`$
+Custo: $` Esforço \times \text{Valor p/ hora} \rightarrow 972 \times 70 = R\$ 68.040`$
 
 
 
