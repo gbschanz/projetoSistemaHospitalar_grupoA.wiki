@@ -18,10 +18,14 @@ Aqui está a tabela atualizada com os coeficientes adicionados:
 | Gerar Estatísticas                                 | 3      | 1         | 3         | 1            | 8          | 1           | 8   | 5.1 |
 | **Total**                                          | **33** | **12**    | **13**    | **18**       | **76**     |
 
+Esforço $`\rightarrow E`$
+Esforço $`\rightarrow E`$
+Esforço $`\rightarrow E`$
+Esforço $`\rightarrow E`$
 
-Esforço: $` PUC \times Produtividade \rightarrow 48.6 \times 20 = 972 horas`$
+Esforço: $` \text{PUC} \times \text{Produtividade} \rightarrow 48.6 \times 20 = 972 horas`$
 
-Prazo: $` \frac{Esforço}{\text{Horas p/ dia} \times Equipe} \rightarrow \frac{972}{8 \times 2} \approx 61 dias`$
+Prazo: $` \frac{\text{Esforço}}{\text{Horas p/ dia} \times \text{Equipe}} \rightarrow \frac{972}{8 \times 2} \approx 61 dias`$
 
 Custo: $` Esforço \times \text{Valor p/ hora} \rightarrow 972 \times 70 = R\$ 68.040`$
 
