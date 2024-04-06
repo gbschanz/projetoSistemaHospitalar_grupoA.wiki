@@ -14,13 +14,13 @@
 | Gerar Estatísticas                                 | 3      | 1         | 3         | 1            | 8          | 1           | 8   | 5.1 |
 | **Total**                                          | **33** | **12**    | **13**    | **18**       | **76**     | **-**       |**-**| **48.6**|
 
-### Esforço
+#### Esforço
 $` \text{PUC} \times \text{Produtividade} \rightarrow 48.6 \times 20 = 972 horas`$
 
-### Prazo
+#### Prazo
 $` \frac{\text{Esforço}}{\text{Horas por dia} \times \text{nº Equipe}} \rightarrow \frac{972}{8 \times 2} \approx 61 dias`$
 
-### Custo
+#### Custo
 $` \text{Esforço} \times \text{Valor por dia} \rightarrow 972 \times 70 = R\$ 68.040`$
 
 
