@@ -19,6 +19,8 @@ Aqui está a tabela atualizada com os coeficientes adicionados:
 | **Total**                                          | **33** | **12**    | **13**    | **18**       | **76**     |
 
 
+Esforço: $` PUC \times Produtividade \rightarrow 48.6 \times 20 = 972 horas`$
+
 Custo de trabalho: $` 2 \times (70 \times (20 \times 48.6)) = R\$ 136.080`$
 
 Para o prazo, considerando APENAS dias uteis $`\frac{\left(20\cdot \:48.6\right)}{8}`$
