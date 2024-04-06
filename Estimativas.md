@@ -2,8 +2,8 @@
 | Caso de Uso                                        | Inter. | Reg. Neg. | Entidades | Manip. Dados | Total |
 |-----------------------------------------------------|--------|-----------|-----------|--------------|-------|
 | Logar no Sistema                                   | 3      | 1         | 1         | 1            | 6     |
-| Consultar Paciente                                 | 3      | 1         | 1         | 1            | 6     |
-| Cadastrar Paciente                                 | 3      | 1         | 1         | 2            | 7     |
+| Consultar Paciente                                 | 3      | 1         | 2         | 1            | 7     |
+| Cadastrar Paciente                                 | 3      | 1         | 2         | 2            | 8     |
 | Cadastrar Exame                                    | 3      | 1         | 2         | 2            | 8     |
 | Cadastrar Prontuário                               | 3      | 1         | 2         | 2            | 8     |
 | Consultar Prontuário                               | 3      | 1         | 2         | 1            | 7     |
@@ -12,7 +12,7 @@
 | Registrar Consulta                                 | 3      | 1         | 2         | 2            | 8     |
 | Controlar Estoque                                  | 3      | 1         | 1         | 3            | 8     |
 | Gerar Estatísticas                                 | 3      | 1         | 1         | 1            | 6     |
-| **Total**                                          | **33** | **11**    | **16**    | **18**       | **78**|
+| **Total**                                          | **33** | **11**    | **18**    | **18**       | **80**|
 
 
 
@@ -28,14 +28,14 @@
 
 2. UC002 - Consultar Paciente:
    - Tipo de interação: Um usuário interagindo através de interface gráfica (3)
-   - Regras de Negócio: Acesso controlado às informações do paciente (1)
+   - Regras de Negócio: Acesso controlado às informações do paciente (2)
    - Entidades: Paciente, Funcionário (2)
    - Tipo de manipulação: Leitura (1)
    - Descrição: Um atendente acessa a funcionalidade de consulta de paciente, busca pelo paciente e visualiza suas informações.
 
 3. UC003 - Cadastrar Paciente:
    - Tipo de interação: Um usuário interagindo através de interface gráfica (3)
-   - Regras de Negócio: Validação de dados do paciente (1)
+   - Regras de Negócio: Validação de dados do paciente (2)
    - Entidades: Paciente, Funcionário (2)
    - Tipo de manipulação: Criar (2)
    - Descrição: Um atendente acessa a funcionalidade de cadastro de paciente, preenche o formulário com as informações do paciente e o cadastra no sistema.
@@ -56,14 +56,14 @@
 
 6. UC006 - Consultar Prontuário:
    - Tipo de interação: Um usuário interagindo através de interface gráfica (3)
-   - Regras de Negócio: Acesso controlado às informações do prontuário (1)
+   - Regras de Negócio: Acesso controlado às informações do prontuário (2)
    - Entidades: Paciente, Prontuário (2)
    - Tipo de manipulação: Ler (1)
    - Descrição: Um médico acessa a funcionalidade de consulta de prontuário, busca pelo prontuário do paciente e visualiza suas informações.
 
 7. UC007 - Consultar Exame:
    - Tipo de interação: Um usuário interagindo através de interface gráfica (3)
-   - Regras de Negócio: Acesso controlado aos resultados dos exames (1)
+   - Regras de Negócio: Acesso controlado aos resultados dos exames (2)
    - Entidades: Paciente, Exame (2)
    - Tipo de manipulação: Ler (1)
    - Descrição: Um médico acessa a funcionalidade de consulta de exame, busca pelo exame do paciente e visualiza seus resultados.
@@ -91,7 +91,7 @@
 
 11. UC011 - Gerar Estatísticas:
     - Tipo de interação: Um usuário interagindo através de interface gráfica (3)
-    - Regras de Negócio: Processamento de dados para geração de estatísticas (1)
+    - Regras de Negócio: Processamento de dados para geração de estatísticas (2)
     - Entidades: Controlar estoque (1)
     - Tipo de manipulação: Ler (1)
     - Descrição: Um supervisor acessa a funcionalidade de geração de estatísticas, define os parâmetros desejados e o sistema processa os dados para apresentar as estatísticas geradas.
