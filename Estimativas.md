@@ -28,14 +28,14 @@
 
 2. UC002 - Consultar Paciente:
    - Tipo de interação: Um usuário interagindo através de interface gráfica (3)
-   - Regras de Negócio: Acesso controlado às informações do paciente (2)
+   - Regras de Negócio: Acesso controlado às informações do paciente (1)
    - Entidades: Paciente, Funcionário (2)
    - Tipo de manipulação: Leitura (1)
    - Descrição: Um atendente acessa a funcionalidade de consulta de paciente, busca pelo paciente e visualiza suas informações.
 
 3. UC003 - Cadastrar Paciente:
    - Tipo de interação: Um usuário interagindo através de interface gráfica (3)
-   - Regras de Negócio: Validação de dados do paciente (2)
+   - Regras de Negócio: Validação de dados do paciente (1)
    - Entidades: Paciente, Funcionário (2)
    - Tipo de manipulação: Criar (2)
    - Descrição: Um atendente acessa a funcionalidade de cadastro de paciente, preenche o formulário com as informações do paciente e o cadastra no sistema.
@@ -63,7 +63,7 @@
 
 7. UC007 - Consultar Exame:
    - Tipo de interação: Um usuário interagindo através de interface gráfica (3)
-   - Regras de Negócio: Acesso controlado aos resultados dos exames (2)
+   - Regras de Negócio: Acesso controlado aos resultados dos exames (1)
    - Entidades: Paciente, Exame (2)
    - Tipo de manipulação: Ler (1)
    - Descrição: Um médico acessa a funcionalidade de consulta de exame, busca pelo exame do paciente e visualiza seus resultados.
@@ -91,7 +91,7 @@
 
 11. UC011 - Gerar Estatísticas:
     - Tipo de interação: Um usuário interagindo através de interface gráfica (3)
-    - Regras de Negócio: Processamento de dados para geração de estatísticas (2)
+    - Regras de Negócio: Processamento de dados para geração de estatísticas (1)
     - Entidades: Controlar estoque (1)
     - Tipo de manipulação: Ler (1)
     - Descrição: Um supervisor acessa a funcionalidade de geração de estatísticas, define os parâmetros desejados e o sistema processa os dados para apresentar as estatísticas geradas.
