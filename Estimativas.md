@@ -104,4 +104,4 @@ Aqui está a tabela atualizada com os coeficientes adicionados:
     - Descrição: Um supervisor acessa a funcionalidade de geração de estatísticas, define os parâmetros desejados e o sistema processa os dados para apresentar as estatísticas geradas.
 
 
-Calculo Custo de trabalho (2\:x\left(70\:\cdot \left(20\:\cdot \:49\right)\:\right)\:)
+Calculo Custo de trabalho 2\times \left(70\times \left(20\times \:48.6\right)\right) = $136080
