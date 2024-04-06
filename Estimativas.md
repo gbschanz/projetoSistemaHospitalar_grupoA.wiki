@@ -2,17 +2,17 @@
 | Caso de Uso                                        | Inter. | Reg. Neg. | Entidades | Manip. Dados | Total |
 |-----------------------------------------------------|--------|-----------|-----------|--------------|-------|
 | Logar no Sistema                                   | 3      | 1         | 1         | 1            | 6     |
-| Consultar Paciente                                 | 3      | 1         | 2         | 1            | 7     |
-| Cadastrar Paciente                                 | 3      | 1         | 2         | 2            | 8     |
-| Cadastrar Exame                                    | 3      | 1         | 2         | 2            | 8     |
-| Cadastrar Prontuário                               | 3      | 1         | 2         | 2            | 8     |
-| Consultar Prontuário                               | 3      | 1         | 2         | 1            | 7     |
-| Consultar Exame                                    | 3      | 1         | 2         | 1            | 7     |
+| Consultar Paciente                                 | 3      | 2         | 1         | 1            | 7     |
+| Cadastrar Paciente                                 | 3      | 1         | 1         | 2            | 7     |
+| Cadastrar Exame                                    | 3      | 1         | 1         | 2            | 7     |
+| Cadastrar Prontuário                               | 3      | 1         | 1         | 2            | 7     |
+| Consultar Prontuário                               | 3      | 1         | 1         | 1            | 6     |
+| Consultar Exame                                    | 3      | 1         | 1         | 1            | 6     |
 | Registrar Funcionário                              | 3      | 1         | 1         | 2            | 7     |
-| Registrar Consulta                                 | 3      | 1         | 2         | 2            | 8     |
+| Registrar Consulta                                 | 3      | 1         | 1         | 2            | 7     |
 | Controlar Estoque                                  | 3      | 1         | 1         | 3            | 8     |
-| Gerar Estatísticas                                 | 3      | 1         | 1         | 1            | 6     |
-| **Total**                                          | **33** | **11**    | **18**    | **18**       | **80**|
+| Gerar Estatísticas                                 | 3      | 1         | 3         | 1            | 8     |
+| **Total**                                          | **33** | **12**    | **13**    | **18**       | **76**|
 
 
 
