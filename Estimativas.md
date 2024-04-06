@@ -3,7 +3,7 @@ Para adicionar as colunas Coeficiente, PA, DA e PUC à tabela, podemos fazer o s
 
 Aqui está a tabela atualizada com os coeficientes adicionados:
 
-| Caso de Uso                                        | Inter. | Reg. Neg. | Entidades | Manip. Dados | Total PNAS | Coeficiente | PA  | PUC |
+| Caso de Uso                                        | Inter. | Reg. Neg. | Entidades | Manip. Dados |    PNAS    | Coeficiente | PA  | PUC |
 |----------------------------------------------------|--------|-----------|-----------|--------------|------------|-------------|-----|-----|
 | Logar no Sistema                                   | 3      | 1         | 1         | 1            | 6          | 1           | 6   | 3.8 |
 | Consultar Paciente                                 | 3      | 2         | 1         | 1            | 7          | 1           | 7   | 4.5 |
