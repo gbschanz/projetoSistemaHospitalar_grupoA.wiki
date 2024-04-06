@@ -19,9 +19,13 @@ Aqui está a tabela atualizada com os coeficientes adicionados:
 | **Total**                                          | **33** | **12**    | **13**    | **18**       | **76**     |
 
 Esforço $`\rightarrow E`$
+
 Produtividade $`\rightarrow Prod`$
+
 Horas por dia $`\rightarrow H`$
+
 Membros Equipe $`\rightarrow M`$
+
 Valor por hora $`\rightarrow V`$
 
 Esforço: $` PUC \times Prod \rightarrow 48.6 \times 20 = 972 horas`$
