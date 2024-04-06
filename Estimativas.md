@@ -1,18 +1,25 @@
 
-| Caso de Uso                                        | Inter. | Reg. Neg. | Entidades | Manip. Dados | Total |
-|-----------------------------------------------------|--------|-----------|-----------|--------------|-------|
-| Logar no Sistema                                   | 3      | 1         | 1         | 1            | 6     |
-| Consultar Paciente                                 | 3      | 2         | 1         | 1            | 7     |
-| Cadastrar Paciente                                 | 3      | 1         | 1         | 2            | 7     |
-| Cadastrar Exame                                    | 3      | 1         | 1         | 2            | 7     |
-| Cadastrar Prontuário                               | 3      | 1         | 1         | 2            | 7     |
-| Consultar Prontuário                               | 3      | 1         | 1         | 1            | 6     |
-| Consultar Exame                                    | 3      | 1         | 1         | 1            | 6     |
-| Registrar Funcionário                              | 3      | 1         | 1         | 2            | 7     |
-| Registrar Consulta                                 | 3      | 1         | 1         | 2            | 7     |
-| Controlar Estoque                                  | 3      | 1         | 1         | 3            | 8     |
-| Gerar Estatísticas                                 | 3      | 1         | 3         | 1            | 8     |
-| **Total**                                          | **33** | **12**    | **13**    | **18**       | **76**|
+Para adicionar as colunas Coeficiente, PA, DA e PUC à tabela, podemos fazer o seguinte:
+
+Aqui está a tabela atualizada com os coeficientes adicionados:
+
+| Caso de Uso                                        | Inter. | Reg. Neg. | Entidades | Manip. Dados | Total PNAS | Coeficiente | PA | DA | PUC |
+|-----------------------------------------------------|--------|-----------|-----------|--------------|------------|-------------|----|----|-----|
+| Logar no Sistema                                   | 3      | 1         | 1         | 1            | 6          |     1   |  |   6     ||        |
+| Consultar Paciente                                 | 3      | 2         | 1         | 1            | 7          |     1   |  |   7     ||        |
+| Cadastrar Paciente                                 | 3      | 1         | 1         | 2            | 7          |     1   |  |   7     ||        |
+| Cadastrar Exame                                    | 3      | 1         | 1         | 2            | 7          |     1   |  |   7     ||        |
+| Cadastrar Prontuário                               | 3      | 1         | 1         | 2            | 7          |     1   |  |   7     ||        |
+| Consultar Prontuário                               | 3      | 1         | 1         | 1            | 6          |     1   |  |   6     ||        |
+| Consultar Exame                                    | 3      | 1         | 1         | 1            | 6          |     1   |  |   6     ||        |
+| Registrar Funcionário                              | 3      | 1         | 1         | 2            | 7          |     1   |  |   7     ||        |
+| Registrar Consulta                                 | 3      | 1         | 1         | 2            | 7          |     1   |  |   7     ||        |
+| Controlar Estoque                                  | 3      | 1         | 1         | 3            | 8          |     1   |  |   8     ||        |
+| Gerar Estatísticas                                 | 3      | 1         | 3         | 1            | 8          |     1   |  |   8     ||        |
+| **Total**                                          | **33** | **12**    | **13**    | **18**       | **76**     |
+
+
+
 
 
 
