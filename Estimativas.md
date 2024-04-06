@@ -1,7 +1,4 @@
-
-Para adicionar as colunas Coeficiente, PA, DA e PUC à tabela, podemos fazer o seguinte:
-
-Aqui está a tabela atualizada com os coeficientes adicionados:
+# Estimativas
 
 | Caso de Uso                                        | Inter. | Reg. Neg. | Entidades | Manip. Dados |    PNAS    | Coeficiente | PA  | PUC |
 |----------------------------------------------------|--------|-----------|-----------|--------------|------------|-------------|-----|-----|
