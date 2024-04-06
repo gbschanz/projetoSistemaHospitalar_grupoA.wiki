@@ -1,4 +1,3 @@
-Claro! Aqui está a tabela com os nomes completos dos casos de uso correspondentes aos códigos:
 
 | Caso de Uso                                        | Inter. | Reg. Neg. | Entidades | Manip. Dados | Total |
 |-----------------------------------------------------|--------|-----------|-----------|--------------|-------|
