@@ -1,5 +1,3 @@
-# Estimativas
-
 | Caso de Uso                                        | Inter. | Reg. Neg. | Entidades | Manip. Dados |    PNAS    | Coeficiente | PA  | PUC |
 |----------------------------------------------------|--------|-----------|-----------|--------------|------------|-------------|-----|-----|
 | Logar no Sistema                                   | 3      | 1         | 1         | 1            | 6          | 1           | 6   | 3.8 |
