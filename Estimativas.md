@@ -12,7 +12,7 @@
 | Registrar Consulta                                 | 3      | 1         | 1         | 2            | 7          | 1           | 7   | 4.5 |
 | Controlar Estoque                                  | 3      | 1         | 1         | 3            | 8          | 1           | 8   | 5.1 |
 | Gerar Estatísticas                                 | 3      | 1         | 3         | 1            | 8          | 1           | 8   | 5.1 |
-| **Total**                                          | **33** | **12**    | **13**    | **18**       | **76**     |             |     | 48.6|
+| **Total**                                          | **33** | **12**    | **13**    | **18**       | **76**     |             |     | **48.6**|
 
 Esforço: $` \text{PUC} \times \text{Produtividade} \rightarrow 48.6 \times 20 = 972 horas`$
 
