@@ -1,4 +1,4 @@
-##Tabela / Cálculos
+## Tabela / Cálculos
 | Caso de Uso                                        | Inter. | Reg. Neg. | Entidades | Manip. Dados |    PNAS    | Coeficiente | PA  | PUC |
 |----------------------------------------------------|--------|-----------|-----------|--------------|------------|-------------|-----|-----|
 | Logar no Sistema                                   | 3      | 1         | 1         | 1            | 6          | 1           | 6   | 3.8 |
@@ -22,8 +22,7 @@ Custo: $` \text{Esforço} \times \text{Valor por dia} \rightarrow 972 \times 70 
 
 
 
-##Descritivo
-
+## Descritivo
 ### UC001 - Logar no Sistema:
 - **Tipo de interação:** Um usuário interagindo através de interface gráfica (3)
 - **Regras de Negócio:** Todos os campos devem ser preenchidos. (1)
