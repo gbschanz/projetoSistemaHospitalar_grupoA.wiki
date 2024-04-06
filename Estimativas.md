@@ -23,9 +23,7 @@ Esforço: $` PUC \times Produtividade \rightarrow 48.6 \times 20 = 972 horas`$
 
 Prazo: $` \frac{Esforço}{Horas p/ dia \times Equipe} \rightarrow \frac{972}{8 \times 2} \approx 61 dias`$
 
-Custo de trabalho: $` 2 \times (70 \times (20 \times 48.6)) = R\$ 136.080`$
-
-Para o prazo, considerando APENAS dias uteis $`\frac{\left(20\cdot \:48.6\right)}{8}`$
+Custo: $` Esforço \times Valor p/ hora \rightarrow 972 \times 70 = R\$ 68.040`$
 
 
 
