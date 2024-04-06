@@ -104,6 +104,6 @@ Aqui está a tabela atualizada com os coeficientes adicionados:
     - Descrição: Um supervisor acessa a funcionalidade de geração de estatísticas, define os parâmetros desejados e o sistema processa os dados para apresentar as estatísticas geradas.
 
 
-Calculo Custo de trabalho:`$`2\cdot(70\cdot(20 \cdot 48.6)) = R\$136080`$`
+Calculo Custo de trabalho:`$2\time(70\time(20 \time 48.6)) = R\$136080$`
 
 Para o prazo, considerando APENAS dias uteis $$\mathrm{simplificar\:}\frac{\left(20\cdot \:48.6\right)}{8}$$
