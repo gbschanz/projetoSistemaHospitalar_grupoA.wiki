@@ -46,7 +46,7 @@ LISTA DE   CANDIDATAS DO SISTEMA
 ## Agrupamento por Lista de serviços
 
 
-| Agrupamentos       | Serviços                     |
+| Serviços       | Operaçôes                     |
 |----------------|----------------------------------|
 | Paciente       | Exibir informações do paciente   |
 | Paciente       | Registrar paciente               |
