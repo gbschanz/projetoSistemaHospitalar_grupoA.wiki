@@ -40,3 +40,25 @@ LISTA DE   CANDIDATAS DO SISTEMA
 | Obter quantidade de   medicamentos
 | Exibir informações da consulta
 | Obter paciente pelo nome
+
+
+
+**Agrupamento por Lista de serviços
+
+
+| Agrupamentos       | Serviços                     |
+|----------------|----------------------------------|
+| Paciente       | Exibir informações do paciente   |
+| Paciente       | Registrar paciente               |
+| Paciente       | Obter paciente pelo nome        |
+| Exame          | Registrar exame                  |
+| Exame          | Exibir resultados de exames      |
+| Prontuário     | Registrar prontuário            |
+| Prontuário     | Exibir informações do prontuário|
+| Funcionário    | Registrar funcionário           |
+| Consulta       | Registrar consulta               |
+| Consulta       | Exibir informações da consulta   |
+| Utilitários    | Validar as credenciais           |
+| Utilitários    | Registrar informações do estoque |
+| Utilitários    | Gerar estatísticas               |
+| Utilitários    | Obter quantidade de medicamentos |
