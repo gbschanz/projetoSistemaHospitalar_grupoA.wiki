@@ -65,7 +65,7 @@ LISTA DE   CANDIDATAS DO SISTEMA
 
 
 
-Aqui está a análise de gaps utilizando tabelas:
+## Análise de gaps utilizando tabelas:
 
 | Operação Candidata         | Serviço Candidato | Cenários de Reuso                                             |
 |----------------------------|-------------------|---------------------------------------------------------------|
@@ -84,4 +84,4 @@ Aqui está a análise de gaps utilizando tabelas:
 | Gerar estatísticas         | Utilitários       | - Utilização de ferramentas de análise de dados e geração de relatórios já disponíveis na organização (por exemplo, BI tools). |
 | Obter quantidade de medicamentos| Utilitários  | - Integração com sistemas de controle de estoque ou farmácia para obter informações sobre a quantidade de medicamentos disponíveis. |
 
-Essa tabela organiza de forma clara as operações candidatas, os serviços candidatos associados a cada uma e os cenários de reuso possíveis para cada operação.
+
