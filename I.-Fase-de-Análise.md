@@ -62,3 +62,26 @@ LISTA DE   CANDIDATAS DO SISTEMA
 | Utilitários    | Registrar informações do estoque |
 | Utilitários    | Gerar estatísticas               |
 | Utilitários    | Obter quantidade de medicamentos |
+
+
+
+Aqui está a análise de gaps utilizando tabelas:
+
+| Operação Candidata         | Serviço Candidato | Cenários de Reuso                                             |
+|----------------------------|-------------------|---------------------------------------------------------------|
+| Exibir informações do paciente | Paciente          | - Se houver um sistema de gestão de pacientes (EHR/EMR) já implementado na instituição, pode-se reutilizar sua funcionalidade de exibir informações do paciente. |
+| Registrar paciente         | Paciente          | - Uma API de registro de pacientes fornecida por um provedor de serviços de saúde ou integração com um sistema de gestão de pacientes existente pode ser utilizada. |
+| Obter paciente pelo nome   | Paciente          | - Se houver um sistema de gestão de pacientes (EHR/EMR) já implementado na instituição, pode-se reutilizar sua funcionalidade de busca de pacientes pelo nome. |
+| Registrar exame            | Exame             | - Integração com sistemas de laboratório existentes para registro de exames, se disponível. |
+| Exibir resultados de exames| Exame             | - Integração com sistemas de laboratório existentes para visualização de resultados de exames, se disponível. |
+| Registrar prontuário       | Prontuário        | - Integração com sistemas de gestão de prontuários eletrônicos (EHR/EMR) existentes na instituição. |
+| Exibir informações do prontuário| Prontuário   | - Utilização de funcionalidades de visualização de prontuários de sistemas de gestão de prontuários eletrônicos (EHR/EMR) já implementados. |
+| Registrar funcionário      | Funcionário       | - Integração com sistemas de gerenciamento de recursos humanos (HRM) existentes na organização. |
+| Registrar consulta         | Consulta          | - Utilização de funcionalidades de registro de consultas de sistemas de gestão de consultas médicas existentes na instituição. |
+| Exibir informações da consulta| Consulta        | - Integração com sistemas de gestão de consultas médicas existentes para visualização de informações da consulta. |
+| Validar as credenciais     | Utilitários       | - Integração com sistemas de autenticação e autorização (por exemplo, LDAP, OAuth) já implementados na organização. |
+| Registrar informações do estoque| Utilitários   | - Integração com sistemas de gestão de estoque existentes na instituição (por exemplo, ERP, sistemas de controle de estoque). |
+| Gerar estatísticas         | Utilitários       | - Utilização de ferramentas de análise de dados e geração de relatórios já disponíveis na organização (por exemplo, BI tools). |
+| Obter quantidade de medicamentos| Utilitários  | - Integração com sistemas de controle de estoque ou farmácia para obter informações sobre a quantidade de medicamentos disponíveis. |
+
+Essa tabela organiza de forma clara as operações candidatas, os serviços candidatos associados a cada uma e os cenários de reuso possíveis para cada operação.
