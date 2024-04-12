@@ -85,3 +85,15 @@ LISTA DE   CANDIDATAS DO SISTEMA
 | Obter quantidade de medicamentos| Utilitários  | - Integração com sistemas de controle de estoque ou farmácia para obter informações sobre a quantidade de medicamentos disponíveis. |
 
 
+
+Serviços | GAPs
+-- | --
+paciente | Implementar operações   do zero
+consulta | Implementar operações   do zero
+exame | Implementar operações   do zero
+funcionário | Implementar operações   do zero
+prontuário | Implementar operações   do zero
+utilitários | Implementar operações   do zero
+
+
+
