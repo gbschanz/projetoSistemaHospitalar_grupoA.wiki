@@ -1,4 +1,4 @@
-### 3 Riscos de Pessoas:
+### Riscos de Pessoas:
 
 1. **Desafio no Treinamento Específico para a Equipe:**
    - O treinamento necessário para a equipe, especialmente médicos e enfermeiros, pode ser mais complexo e demorado devido à natureza técnica e especializada do trabalho. A falta de compreensão completa das ferramentas e processos pode resultar em erros, retrabalho e baixa qualidade do serviço.
