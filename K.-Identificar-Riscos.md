@@ -33,6 +33,9 @@
 
 
 
+
+
+
 | ID | Riscos                                                           | Probabilidade | Impacto | Importância |
 |----|------------------------------------------------------------------|---------------|---------|-------------|
 | 1  | Mudanças Propostas nos Requisitos Demandam Grande Retrabalho     | Alta          | Alto    | Alta        |
@@ -44,3 +47,42 @@
 | 7  | Dificuldade de Compreensão dos Clientes sobre o Impacto das Mudanças nos Requisitos | Média         | Médio   | Média       |
 | 8  | Disponibilidade do Sistema Online                               | Baixa         | Alto    | Baixa-Média |
 | 9  | Risco de Divergência de Opiniões                                | Baixa         | Médio   | Baixa-Média |
+
+
+
+
+1. **Mudanças Propostas nos Requisitos Demandam Grande Retrabalho:**
+   - Mitigação: Abordagem ágil, revisões regulares, comunicação aberta.
+   - Contingência: Alocar recursos extras, ajustar o cronograma, negociar flexibilidade.
+
+2. **Complexidade na Integração do Sistema:**
+   - Mitigação: Análise detalhada, padrões de integração, testes regulares.
+   - Contingência: Equipe de suporte técnico, soluções alternativas, comunicação proativa.
+
+3. **Desafio no Treinamento Específico para a Equipe:**
+   - Mitigação: Programa de treinamento abrangente, mentoria, feedback.
+   - Contingência: Compartilhamento de conhecimento, consultores externos, processos de revisão.
+
+4. **Dependência Excessiva de Membros da Equipe:**
+   - Mitigação: Treinamento cruzado, cultura de colaboração, plano de contingência.
+   - Contingência: Recursos externos, redistribuição de tarefas, revisão do cronograma.
+
+5. **Estimativas de Tempo e Recursos Imprecisas:**
+   - Mitigação: Análise detalhada, envolvimento de especialistas, revisão regular.
+   - Contingência: Revisão do cronograma, realocação de recursos, comunicação proativa.
+
+6. **Desempenho Insuficiente do Banco de Dados:**
+   - Mitigação: Testes de desempenho, tecnologias escaláveis, monitoramento contínuo.
+   - Contingência: Otimização adicional, implementação de caches, migração para solução mais robusta.
+
+7. **Dificuldade de Compreensão dos Clientes sobre o Impacto das Mudanças nos Requisitos:**
+   - Mitigação: Reuniões regulares, protótipos, documentação clara.
+   - Contingência: Processos de revisão, comunicação proativa, ajustes conforme necessário.
+
+8. **Disponibilidade do Sistema Online:**
+   - Mitigação: Arquitetura redundante, manutenções preventivas, planos de recuperação.
+   - Contingência: Equipe de suporte 24/7, backups regulares, comunicações de contingência.
+
+9. **Risco de Divergência de Opiniões:**
+   - Mitigação: Processos claros de decisão, técnicas de resolução de conflitos.
+   - Contingência: Mediador neutro, comitê de governança, canais abertos de comunicação.
