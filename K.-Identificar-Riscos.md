@@ -93,9 +93,10 @@
 | Análise       | - Desafio no Treinamento Específico para a Equipe                |
 |               | - Dependência Excessiva de Membros da Equipe                     |
 | Design        | - Mudanças Propostas nos Requisitos Demandam Grande Retrabalho   |
+|               | - Risco de Divergência de Opiniões                                |
 |               | - Estimativas de Tempo e Recursos Imprecisas                     |
 | Implementação | - Complexidade na Integração do Sistema                          |
 |               | - Desempenho Insuficiente do Banco de Dados                      |
 | Implantação   | - Dificuldade de Compreensão dos Clientes sobre o Impacto das Mudanças nos Requisitos |
 |               | - Disponibilidade do Sistema Online                               |
-|               | - Risco de Divergência de Opiniões                                |
+
