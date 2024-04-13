@@ -30,3 +30,17 @@
 
 3. **Complexidade na Integração do Sistema:**
    - Dado que o projeto envolve vários setores do hospital se comunicando, há um risco significativo de complexidade na integração do sistema. A interoperabilidade entre diferentes sistemas e departamentos pode apresentar desafios técnicos, como problemas de compatibilidade, inconsistências nos dados e dificuldades na sincronização das informações, o que pode afetar a eficiência e a eficácia do sistema como um todo.
+
+
+
+| ID | Riscos                                                           | Probabilidade | Impacto | Importância |
+|----|------------------------------------------------------------------|---------------|---------|-------------|
+| 1  | Mudanças Propostas nos Requisitos Demandam Grande Retrabalho     | Alta          | Alto    | Alta        |
+| 2  | Complexidade na Integração do Sistema                           | Alta          | Alto    | Alta        |
+| 3  | Desafio no Treinamento Específico para a Equipe                 | Média         | Alto    | Média-Alta  |
+| 4  | Dependência Excessiva de Membros da Equipe                      | Média         | Alto    | Média-Alta  |
+| 5  | Estimativas de Tempo e Recursos Imprecisas                      | Média         | Alto    | Média-Alta  |
+| 6  | Desempenho Insuficiente do Banco de Dados                       | Média         | Alto    | Média-Alta  |
+| 7  | Dificuldade de Compreensão dos Clientes sobre o Impacto das Mudanças nos Requisitos | Média         | Médio   | Média       |
+| 8  | Disponibilidade do Sistema Online                               | Baixa         | Alto    | Baixa-Média |
+| 9  | Risco de Divergência de Opiniões                                | Baixa         | Médio   | Baixa-Média |
