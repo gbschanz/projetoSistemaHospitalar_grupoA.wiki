@@ -90,8 +90,8 @@
 
 | Fase          | Riscos                                                           |
 |---------------|------------------------------------------------------------------|
-| Análise       | - Desafio no Treinamento Específico para a Equipe                |
-|               | - Dependência Excessiva de Membros da Equipe                     |
+| Análise       | - Desafio no Treinamento Específico para a Equipe médica                |
+|               | - Dependência Excessiva de Membros da Equipe de desenvolvimento                    |
 | Design        | - Mudanças Propostas nos Requisitos Demandam Grande Retrabalho   |
 |               | - Risco de Divergência de Opiniões                                |
 |               | - Estimativas de Tempo e Recursos Imprecisas                     |
