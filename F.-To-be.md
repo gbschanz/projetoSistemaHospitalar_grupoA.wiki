@@ -1,5 +1,5 @@
 # Consultar Exame / Prontuário
-![image](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/102989290/92d5b718-ddc2-471e-85bb-8b1757ee1125)
+![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/102989290/1ceb5bcc-d823-457d-962b-908076ec0914)
 
 # Cadastrar Exame / Prontuário
 ![image](https://github.com/notAkuni/projetoSistemaHospitalar_grupoA/assets/102989290/ac2092ab-654d-4460-9de6-c0186e01a396)
