@@ -72,9 +72,17 @@ LISTA DE   CANDIDATAS DO SISTEMA
 
 ### Camada de Dados (Backend):
 
-| Serviço      | Operações                                     |
-|--------------|-----------------------------------------------|
-| GAPs         | - Implementar operações do zero               |
+
+
+| Serviço      | Operações a Implementar                |
+|--------------|---------------------------------------|
+| Paciente     | Implementar operações do zero         |
+| Consulta     | Implementar operações do zero         |
+| Exame        | Implementar operações do zero         |
+| Funcionário  | Implementar operações do zero         |
+| Prontuário   | Implementar operações do zero         |
+| Utilitários  | Implementar operações do zero         |
+
 
 ### Classificação segundo o Reuso e Granularidade:
 
