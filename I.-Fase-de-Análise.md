@@ -89,7 +89,6 @@ LISTA DE   CANDIDATAS DO SISTEMA
   - **Serviços de Alta Granularidade:**
     - Serviços que abrangem várias operações ou funcionalidades relacionadas.
 
-Esse formato facilita a visualização e compreensão das informações quando adicionadas ao Git.
 
 
 
