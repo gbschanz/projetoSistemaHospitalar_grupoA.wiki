@@ -46,34 +46,50 @@ LISTA DE   CANDIDATAS DO SISTEMA
 ## Agrupamento por Lista de serviços
 
 
-| Serviços       | Operaçôes                     |
-|----------------|----------------------------------|
-| Paciente       | Exibir informações do paciente   |
-| Paciente       | Registrar paciente               |
-| Paciente       | Obter paciente pelo nome        |
-| Exame          | Registrar exame                  |
-| Exame          | Exibir resultados de exames      |
-| Prontuário     | Registrar prontuário            |
-| Prontuário     | Exibir informações do prontuário|
-| Funcionário    | Registrar funcionário           |
-| Consulta       | Registrar consulta               |
-| Consulta       | Exibir informações da consulta   |
-| Utilitários    | Validar as credenciais           |
-| Utilitários    | Registrar informações do estoque |
-| Utilitários    | Gerar estatísticas               |
-| Utilitários    | Obter quantidade de medicamentos |
+### Camada de Apresentação (Frontend):
 
+| Serviço      | Operações                                     |
+|--------------|-----------------------------------------------|
+| Paciente     | - Exibir informações do paciente              |
+|              | - Registrar paciente                          |
+|              | - Obter paciente pelo nome                    |
+| Exame        | - Registrar exame                             |
+|              | - Exibir resultados de exames                 |
+| Prontuário   | - Registrar prontuário                        |
+|              | - Exibir informações do prontuário            |
+| Consulta     | - Registrar consulta                          |
+|              | - Exibir informações da consulta              |
 
+### Camada de Lógica de Negócio (Backend):
 
+| Serviço      | Operações                                     |
+|--------------|-----------------------------------------------|
+| Funcionário  | - Registrar funcionário                       |
+| Utilitários  | - Validar as credenciais                      |
+|              | - Registrar informações do estoque            |
+|              | - Gerar estatísticas                          |
+|              | - Obter quantidade de medicamentos            |
 
-Serviços | GAPs
--- | --
-Paciente | Implementar operações   do zero
-Consulta | Implementar operações   do zero
-Exame | Implementar operações   do zero
-Funcionário | Implementar operações   do zero
-Prontuário | Implementar operações   do zero
-Utilitários | Implementar operações   do zero
+### Camada de Dados (Backend):
+
+| Serviço      | Operações                                     |
+|--------------|-----------------------------------------------|
+| GAPs         | - Implementar operações do zero               |
+
+### Classificação segundo o Reuso e Granularidade:
+
+- **Reuso:**
+  - **Alto Reuso:**
+    - Operações comuns a múltiplos serviços, como validação de credenciais e obtenção de quantidade de medicamentos.
+  - **Baixo Reuso:**
+    - Operações específicas de cada serviço, como registrar paciente, registrar exame, etc.
+- **Granularidade:**
+  - **Serviços de Baixa Granularidade:**
+    - Serviços que realizam operações específicas e bem definidas.
+  - **Serviços de Alta Granularidade:**
+    - Serviços que abrangem várias operações ou funcionalidades relacionadas.
+
+Esse formato facilita a visualização e compreensão das informações quando adicionadas ao Git.
 
 
 
