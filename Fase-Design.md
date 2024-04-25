@@ -1,4 +1,4 @@
-Claro, aqui está uma especificação mais abrangente dos esquemas de mensagens para todos os serviços mencionados:
+
 
 ### 1. Serviço de Paciente:
 
@@ -70,9 +70,54 @@ Claro, aqui está uma especificação mais abrangente dos esquemas de mensagens 
 }
 ```
 
-### 3. Serviço de Exame (Esquemas similares aos de Consulta)
 
-### 4. Serviço de Prontuário (Esquemas similares aos de Consulta)
+
+### 3. Serviço de Exame:
+
+#### Mensagem de Solicitação para Registrar Exame:
+```json
+{
+  "id_paciente": "integer",
+  "tipo_exame": "string",
+  "data": "string",
+  "resultado": "string",
+  "observacoes": "string"
+}
+```
+
+#### Mensagem de Resposta para Registro de Exame:
+```json
+{
+  "id": "integer",
+  "mensagem": "string",
+  "sucesso": "boolean"
+}
+```
+
+### 4. Serviço de Prontuário:
+
+#### Mensagem de Solicitação para Registrar Prontuário:
+```json
+{
+  "id_paciente": "integer",
+  "data": "string",
+  "anamnese": "string",
+  "diagnostico": "string",
+  "tratamento": "string",
+  "observacoes": "string"
+}
+```
+
+#### Mensagem de Resposta para Registro de Prontuário:
+```json
+{
+  "id": "integer",
+  "mensagem": "string",
+  "sucesso": "boolean"
+}
+```
+
+
 
 ### 5. Serviço de Funcionário:
 
