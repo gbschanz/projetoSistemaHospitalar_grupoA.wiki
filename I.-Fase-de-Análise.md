@@ -64,6 +64,12 @@ LISTA DE   CANDIDATAS DO SISTEMA
 | + Registrar consulta |
 | + Exibir informações da consulta |
 
+| **<< Serviço Prontuário >>** |
+| ---------------- |
+| Tipo: Entidade |
+| + Registrar prontuário |
+| + Exibir informações do prontuário |
+
 | **<< Serviço Relatório >>** |
 | ---------------- |
 | Tipo: Tarefa |
