@@ -67,3 +67,46 @@ LISTA DE   CANDIDATAS DO SISTEMA
 | Funcionário  | Implementar operações do zero         |
 | Prontuário   | Implementar operações do zero         |
 | Utilitários  | Implementar operações do zero         |
+
+
+
+
+
+### Camada de Lógica de Negócio (Backend):
+
+| Serviço      | Operações                                     |
+|--------------|-----------------------------------------------|
+| Funcionário  | - Registrar funcionário                       |
+| Utilitários  | - Validar as credenciais                      |
+|              | - Registrar informações do estoque            |
+|              | - Gerar estatísticas                          |
+|              | - Obter quantidade de medicamentos            |
+
+### Camada de Dados (Backend):
+
+
+
+| Serviço      | Operações a Implementar                |
+|--------------|---------------------------------------|
+| Paciente     | Implementar operações do zero         |
+| Consulta     | Implementar operações do zero         |
+| Exame        | Implementar operações do zero         |
+| Funcionário  | Implementar operações do zero         |
+| Prontuário   | Implementar operações do zero         |
+| Utilitários  | Implementar operações do zero         |
+
+
+### Classificação segundo o Reuso e Granularidade:
+
+- **Reuso:**
+  - **Alto Reuso:**
+    - Operações comuns a múltiplos serviços, como validação de credenciais e obtenção de quantidade de medicamentos.
+  - **Baixo Reuso:**
+    - Operações específicas de cada serviço, como registrar paciente, registrar exame, etc.
+- **Granularidade:**
+  - **Serviços de Baixa Granularidade:**
+    - Serviços que realizam operações específicas e bem definidas.
+  - **Serviços de Alta Granularidade:**
+    - Serviços que abrangem várias operações ou funcionalidades relacionadas.
+
+
