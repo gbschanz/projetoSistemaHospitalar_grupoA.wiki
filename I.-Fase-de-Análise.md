@@ -46,8 +46,6 @@ LISTA DE   CANDIDATAS DO SISTEMA
 ## Agrupamento por Lista de serviços
 
 
-### Camada de Apresentação:
-
 | Serviço      | Operações                                     |
 |--------------|-----------------------------------------------|
 | Paciente     | - Exibir informações do paciente              |
