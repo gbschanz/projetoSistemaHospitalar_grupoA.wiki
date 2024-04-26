@@ -29,15 +29,15 @@ LISTA DE   CANDIDATAS DO SISTEMA
 | Registrar exame
 | Validar dados do prontuário
 | Registrar prontuário
-| Exibir informações do   prontuário
+| Exibir informações do prontuário
 | Exibir resultados de exames
 | Validar dados do funcionário
 | Registrar funcionário
 | Validar dados da consulta
 | Registrar consulta
-| Registrar informações do   estoque
+| Registrar informações do estoque
 | Gerar estatísticas
-| Obter quantidade de   medicamentos
+| Obter quantidade de medicamentos
 | Exibir informações da consulta
 | Obter paciente pelo nome
 
@@ -45,28 +45,40 @@ LISTA DE   CANDIDATAS DO SISTEMA
 
 ## Agrupamento por Lista de serviços
 
-| Serviço Paciente |
+| **<< Serviço Paciente >>** |
 | ---------------- |
 | Tipo: Entidade |
 | + Exibir informações do paciente |
-| + Registrar paciente|
+| + Registrar paciente |
 | + Obter paciente pelo nome |
 
+| **<< Serviço Exame >>** |
+| ---------------- |
+| Tipo: Entidade |
+| + Registrar exame |
+| + Exibir resultados de exames |
 
+| **<< Serviço Consulta >>** |
+| ---------------- |
+| Tipo: Entidade |
+| + Registrar consulta |
+| + Exibir informações da consulta |
 
+| **<< Serviço Relatório >>** |
+| ---------------- |
+| Tipo: Tarefa |
+| + Obter quantidade de medicamentos |
+| + Gerar estatísticas |
 
+| **<< Serviço Validar >>** |
+| ---------------- |
+| Tipo: Utilitário |
+| + Validar credenciais |
+| + Validar dados do exame |
+| + Validar dados da consulta |
+| + Validar dados do funcionário |
+| + Validar dados do paciente |
 
-| Serviço      | Operações                                     |
-|--------------|-----------------------------------------------|
-| Paciente     | - Exibir informações do paciente              |
-|              | - Registrar paciente                          |
-|              | - Obter paciente pelo nome                    |
-| Exame        | - Registrar exame                             |
-|              | - Exibir resultados de exames                 |
-| Prontuário   | - Registrar prontuário                        |
-|              | - Exibir informações do prontuário            |
-| Consulta     | - Registrar consulta                          |
-|              | - Exibir informações da consulta              |
 
 
 | Serviço      | Operações a Implementar                |
