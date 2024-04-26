@@ -43,4 +43,20 @@ LISTA DE   CANDIDATAS DO SISTEMA
 
 
 
+## Agrupamento por Lista de serviços
+
+
+### Camada de Apresentação (Frontend):
+
+| Serviço      | Operações                                     |
+|--------------|-----------------------------------------------|
+| Paciente     | - Exibir informações do paciente              |
+|              | - Registrar paciente                          |
+|              | - Obter paciente pelo nome                    |
+| Exame        | - Registrar exame                             |
+|              | - Exibir resultados de exames                 |
+| Prontuário   | - Registrar prontuário                        |
+|              | - Exibir informações do prontuário            |
+| Consulta     | - Registrar consulta                          |
+|              | - Exibir informações da consulta              |
 
