@@ -45,7 +45,7 @@ LISTA DE   CANDIDATAS DO SISTEMA
 
 ## Agrupamento por Lista de serviços
 
-| Serviço Paciente|
+| Serviço Paciente |
 | Tipo: Entidade |
 | + Exibir informações do paciente |
 | + Registrar paciente|
