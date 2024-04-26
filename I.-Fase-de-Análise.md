@@ -46,7 +46,7 @@ LISTA DE   CANDIDATAS DO SISTEMA
 ## Agrupamento por Lista de serviços
 
 
-### Camada de Apresentação (Frontend):
+### Camada de Apresentação:
 
 | Serviço      | Operações                                     |
 |--------------|-----------------------------------------------|
@@ -60,3 +60,12 @@ LISTA DE   CANDIDATAS DO SISTEMA
 | Consulta     | - Registrar consulta                          |
 |              | - Exibir informações da consulta              |
 
+
+| Serviço      | Operações a Implementar                |
+|--------------|---------------------------------------|
+| Paciente     | Implementar operações do zero         |
+| Consulta     | Implementar operações do zero         |
+| Exame        | Implementar operações do zero         |
+| Funcionário  | Implementar operações do zero         |
+| Prontuário   | Implementar operações do zero         |
+| Utilitários  | Implementar operações do zero         |
