@@ -79,11 +79,7 @@ LISTA DE   CANDIDATAS DO SISTEMA
 | **<< Serviço Validar >>** |
 | ---------------- |
 | Tipo: Utilitário |
-| + Validar credenciais |
-| + Validar dados do exame |
-| + Validar dados da consulta |
-| + Validar dados do funcionário |
-| + Validar dados do paciente |
+| + Validar dados |
 
 
 
