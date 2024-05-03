@@ -9,9 +9,9 @@
 | -nome: string | -idPaciente: int| -idPaciente: int | -idPaciente: int | -nome: string |
 | -idade: int | -data: date | -tipoExame: string | -data: date | -data: date | -cargo: string |
 | -sexo: string | -sintomas: string | -data: date | -diagnostico: string | -departamento: string |
-| -telefone: string | -diagnostico: string | -resultado: string | -tratamento: string | -salario: float |
-| -endereco: string | -tratamento: string | -observacoes: string | -observacoes: string | -dataAdmissao: date |
-| | -observacoes: string | | -anamnese: string |
+| -telefone: string | -medicoResponsavel: string | -resultado: string | -tratamento: string | -salario: float |
+| -endereco: string | -departamento: string | -observacoes: string | -observacoes: string | -dataAdmissao: date |
+| | -observacoes: string | -imagem: image | -anamnese: string |
 
 | <p>**<< Mensagem >>** <p>Medicamento|
 | ---------------- |
@@ -21,8 +21,8 @@
 ## Interfaces de Serviço
 | **<< Interface ServicoExame >>** |
 |------------------------|
-| + registrarExame(dadosExame: idExame) |
-| + exibirInformacoes(idExame: idExame) |
+| + registrarExame(exame: DadosExame) |
+| + exibirInformacoesExame(idExame: DadosExame) |
 
 | **<< Interface ServicoRelatorio >>** |
 |----------------------------|
@@ -31,8 +31,9 @@
 
 | **<< Interface ServicoPaciente >>** |
 |---------------------------|
-| + inserirPaciente(DadosPacientes: IdPacientes) |
+| + inserirPaciente(paciente: DadosPaciente) |
 | + obterPacientePeloNome(nome: DadosPacientes) |
+| + exibirInformaçõesPaciente(idPaciente: DadosPacientes) |
 
 | **<< Interface ServicoValidar >>** |
 |--------------------------|
@@ -40,39 +41,39 @@
 
 | **<< Interface ServicoProntuario >>** |
 |------------------------------|
-| + registrarProntuario(dadosProntuario: idProntuario) |
-| + exibirInformacoesProntuario(idProntuario: informacoesProntuario) |
+| + registrarProntuario(prontuario: DadosProntuario) |
+| + exibirInformacoesProntuario(idProntuario: DadosProntuario) |
 
 | **<< Interface ServicoConsulta >>** |
 |---------------------------|
-| + registrarConsulta(Consulta: DadosConsulta) |
+| + registrarConsulta(consulta: DadosConsulta) |
 | + exibirInformacoesConsulta(idConsulta: DadosConsulta) |
 
 
 ## Políticas e SLA
 
 **Interface ServicoExame**
-- Política: Os exames devem ser registrados no sistema
-- SLA: O registro do exame deve ser concluído em no máximo 1 minuto
+- Política: Caso o exame possua imagem, ela deve estar no formato .jpeg
+- SLA: O processamento do registro não deve passar de 5 segundos.
 
 
 **Interface ServicoRelatorio**
-- Política: Fornecer a quantidade de medicamentos disponíveis no sistema, gerar estatísticas com base nos dados fornecidos
-- SLA: A obtenção da quantidade de medicamentos deve ser concluída em menos de 5 segundos, a geração das estatísticas deve ser concluída em no máximo 1 minuto
+- Política: A data do relatorio solicitado não pode ser de dias futuros.
+- SLA: A geração do relatório não deve ultrapassar 10 segundos.
 
 
 **Interface ServicoPaciente**
-- Política: Inserir novos pacientes no sistema, obter informações de um paciente pelo nome
-- SLA: A inserção do paciente deve ser concluída em menos de 10 segundos, a obtenção das informações do paciente deve ser concluída em menos de 3 segundos
+- Política: As primeiras letras do nome dos pacientes devem ser maiúsculas. O número do telefone deve ser composto apenas de números.
+- SLA: A inserção do paciente deve ser concluída em menos de 10 segundos, a obtenção das informações do paciente deve ser concluída em menos de 3 segundos.
 
 **Interface ServicoValidar**
-- Política: Validar os dados fornecidos
-- SLA: A validação dos dados deve ser concluída em menos de 1 segundo
+- Política: Os dados devem estar normalizados.
+- SLA: A validação dos dados deve ser concluída em menos de 1 segundo.
 
 **Interface ServicoProntuario**
-- Política: Registrar informações de prontuário no sistema, exibir as informações de prontuário
-- SLA: O registro do prontuário deve ser concluído em menos de 5 segundos, a exibição das informações do prontuário deve ser concluída em menos de 3 segundos
+- Política: A anamnese deve estar completamente preenchiada.
+- SLA: O registro do prontuário deve ser concluído em menos de 5 segundos, a exibição das informações do prontuário deve ser concluída em menos de 3 segundos.
 
 **Interface ServicoConsulta**
-- Política: Registrar informações de consulta no sistema, exibir as informações da consulta
+- Política: Consultas não podem ser registradas para dias passados.
 - SLA: O registro da consulta deve ser concluído em menos de 5 segundos, a exibição das informações da consulta deve ser concluída em menos de 3 segundos
