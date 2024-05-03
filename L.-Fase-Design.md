@@ -3,7 +3,7 @@
 
 ## Esquema de Mensagens
 
-| <p>**<< Mensagem >>** <p>Paciente | <p>**<< Mensagem >>** <p>Consulta | <p>**<< Mensagem >>** <p>Exame | <p>**<< Mensagem >>** <p>Prontuario|
+| <p>**<< Mensagem >>** <p>Paciente | <p>**<< Mensagem >>** <p>Consulta | <p>**<< Mensagem >>** <p>Exame | <p>**<< Mensagem >>** <p>Prontuario |
 | ---------------- | ---------------- | ---------------- |
 | -id: int | -id: int | -id: int| -id: int |
 | -nome: string | -idPaciente: int| -idPaciente: int | -idPaciente: int|
@@ -11,15 +11,8 @@
 | -sexo: string | -sintomas: string | -data: date | -diagnostico: string |
 | -telefone: string | -diagnostico: string | -resultado: string | -tratamento: string |
 | -endereco: string | -tratamento: string | -observacoes: string | -observacoes: string |
-| | -observacoes: string | -anamnese: string |
+| | -observacoes: string | | -anamnese: string |
 
-| -id: int|
-| -idPaciente: int|
-| -data: date |
-| -diagnostico: string |
-| -tratamento: string |
-| -observacoes: string |
-| -anamnese: string |
 
 
 | <p>**<< Mensagem >>** <p>Consulta |
