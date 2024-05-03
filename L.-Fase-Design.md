@@ -4,7 +4,7 @@
 ## Esquema de Mensagens
 
 | <p>**<< Mensagem >>** <p>Paciente | <p>**<< Mensagem >>** <p>Consulta | <p>**<< Mensagem >>** <p>Exame | <p>**<< Mensagem >>** <p>Prontuario |
-| ---------------- | ---------------- | ---------------- |
+| ---------------- | ---------------- | ---------------- | ---------------- |
 | -id: int | -id: int | -id: int| -id: int |
 | -nome: string | -idPaciente: int| -idPaciente: int | -idPaciente: int|
 | -idade: int | -data: date | -tipoExame: string | -data: date | -data: date |
