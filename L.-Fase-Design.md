@@ -93,29 +93,28 @@
 
 ## Políticas e SLA
 
-Interface ServicoExame
+** Interface ServicoExame **
 - Política: Os exames devem ser registrados no sistema
 - SLA: O registro do exame deve ser concluído em no máximo 1 minuto
 
 
-Interface ServicoRelatorio
-
+** Interface ServicoRelatorio **
 - Política: Fornecer a quantidade de medicamentos disponíveis no sistema, gerar estatísticas com base nos dados fornecidos
 - SLA: A obtenção da quantidade de medicamentos deve ser concluída em menos de 5 segundos, a geração das estatísticas deve ser concluída em no máximo 1 minuto
 
 
-Interface ServicoPaciente
+** Interface ServicoPaciente **
 - Política: Inserir novos pacientes no sistema, obter informações de um paciente pelo nome
 - SLA: A inserção do paciente deve ser concluída em menos de 10 segundos, a obtenção das informações do paciente deve ser concluída em menos de 3 segundos
 
-Interface ServicoValidar
+** Interface ServicoValidar **
 - Política: Validar os dados fornecidos
 - SLA: A validação dos dados deve ser concluída em menos de 1 segundo
 
-Interface ServicoProntuario
+** Interface ServicoProntuario **
 - Política: Registrar informações de prontuário no sistema, exibir as informações de prontuário
 - SLA: O registro do prontuário deve ser concluído em menos de 5 segundos, a exibição das informações do prontuário deve ser concluída em menos de 3 segundos
 
-Interface ServicoConsulta
+** Interface ServicoConsulta **
 - Política: Registrar informações de consulta no sistema, exibir as informações da consulta
 - SLA: O registro da consulta deve ser concluído em menos de 5 segundos, a exibição das informações da consulta deve ser concluída em menos de 3 segundos
