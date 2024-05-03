@@ -14,7 +14,7 @@
 | ---------------- | ---------------- |
 | -idMedicamento: int | -idRelatorio: int |
 | -nomeMedicamento: string | -dataInicial: date |
-| |  -dataFim: date |
+| -quantidade: int |  -dataFim: date |
 
 ## Interfaces de Serviço
 
