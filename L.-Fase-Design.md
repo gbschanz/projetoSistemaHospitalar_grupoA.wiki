@@ -92,31 +92,22 @@
 
 
 ## Políticas e SLA
+
 | Interface ServicoExame                                   |
-|----------------------------------------------------------|
-| + registrarExame(dadosExame: idExame)                    |
 |   - Política: Os exames devem ser registrados no sistema |
 |   - SLA: O registro do exame deve ser concluído em no máximo 1 minuto |
-| | Input: idExame: integer                                |
-| | Output: resultadosExames: DadosExame                   |
+
 
 | Interface ServicoRelatorio                               |
 |----------------------------------------------------------|
-| + obterQuantidadeMedicamentos(quantidadeMedicamentos)    |
-|   - Política: Fornecer a quantidade de medicamentos disponíveis no sistema |
-|   - SLA: A obtenção da quantidade de medicamentos deve ser concluída em menos de 5 segundos |
-| + gerarEstatisticas(periodo: DadosEstatisticas)          |
-|   - Política: Gerar estatísticas com base nos dados fornecidos |
-|   - SLA: A geração das estatísticas deve ser concluída em no máximo 1 minuto |
+|   - Política: Fornecer a quantidade de medicamentos disponíveis no sistema, gerar estatísticas com base nos dados fornecidos |
+|   - SLA: A obtenção da quantidade de medicamentos deve ser concluída em menos de 5 segundos, a geração das estatísticas deve ser concluída em no máximo 1 minuto |
+
 
 | Interface ServicoPaciente                                |
 |----------------------------------------------------------|
-| + inserirPaciente(DadosPacientes: IdPacientes)           |
-|   - Política: Inserir novos pacientes no sistema         |
-|   - SLA: A inserção do paciente deve ser concluída em menos de 10 segundos |
-| + obterPacientePeloNome(nome: DadosPacientes)            |
-|   - Política: Obter informações de um paciente pelo nome |
-|   - SLA: A obtenção das informações do paciente deve ser concluída em menos de 3 segundos |
+|   - Política: Inserir novos pacientes no sistema, obter informações de um paciente pelo nome         |
+|   - SLA: A inserção do paciente deve ser concluída em menos de 10 segundos, a obtenção das informações do paciente deve ser concluída em menos de 3 segundos |
 
 | Interface ServicoValidar                                 |
 |----------------------------------------------------------|
