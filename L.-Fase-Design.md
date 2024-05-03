@@ -4,8 +4,8 @@
 | ---------------- | ---------------- | ---------------- | ---------------- | ---------------- |
 | -idPaciente: int | -idConsulta: int | -idExame: int| -idProntuario: int | -idFuncionario: int |
 | -nome: string | -idPaciente: int| -idPaciente: int | -idPaciente: int | -nome: string |
-| -idade: int | -data: date | -tipoExame: string | -data: date | -data: date | -cargo: string |
-| -sexo: string | -sintomas: string | -data: date | -diagnostico: string | -departamento: string |
+| -idade: int | -data: date | -data: date| -data: date | -data: date | -cargo: string |
+| -sexo: string | -sintomas: string | -tipoExame: string | -diagnostico: string | -departamento: string |
 | -telefone: string | -medico: string | -resultado: string | -tratamento: string | -salario: float |
 | -endereco: string | -departamento: string | -observacoes: string | -observacoes: string | -dataAdmissao: date |
 | | -observacoes: string | -imagem: image | -anamnese: string |
