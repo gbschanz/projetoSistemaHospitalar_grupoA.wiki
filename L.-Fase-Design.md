@@ -4,7 +4,6 @@
 | **<< Mensagem >>** |
 | ---------------- |
 | Paciente |
-| ---------------- |
 | -id: int|
 | -nome: string |
 | -idade: int |
