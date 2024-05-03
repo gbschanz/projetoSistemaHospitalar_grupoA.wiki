@@ -10,6 +10,7 @@
 | -telefone: string |
 | -endereco: string |
 
+
 | <p>**<< Mensagem >>** <p>Consulta |
 | ---------------- |
 | -id: int|
@@ -19,3 +20,14 @@
 | -diagnostico: string |
 | -tratamento: string |
 | -observacoes: string |
+
+
+| <p>**<< Mensagem >>** <p>Exame|
+| ---------------- |
+| -id: int|
+| -idPaciente: int|
+| -tipoExame: string|
+| -data: date|
+| -resultado: string |
+| -observacoes: string |
+
