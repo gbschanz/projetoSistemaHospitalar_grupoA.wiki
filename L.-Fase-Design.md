@@ -9,7 +9,7 @@
 | -nome: string | -idPaciente: int| -idPaciente: int | -idPaciente: int | -nome: string |
 | -idade: int | -data: date | -tipoExame: string | -data: date | -data: date | -cargo: string |
 | -sexo: string | -sintomas: string | -data: date | -diagnostico: string | -departamento: string |
-| -telefone: string | -medicoResponsavel: string | -resultado: string | -tratamento: string | -salario: float |
+| -telefone: string | -medico: string | -resultado: string | -tratamento: string | -salario: float |
 | -endereco: string | -departamento: string | -observacoes: string | -observacoes: string | -dataAdmissao: date |
 | | -observacoes: string | -imagem: image | -anamnese: string |
 
