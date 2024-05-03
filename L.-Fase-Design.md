@@ -2,7 +2,7 @@
 
 
 | **<< Mensagem >>** |
-| **<< Paciente >>** |
+| Paciente |
 | ---------------- |
 | -id: int|
 | -nome: string |
