@@ -48,7 +48,6 @@ LISTA DE   CANDIDATAS DO SISTEMA
 | **<< Serviço Paciente >>** |
 | ---------------- |
 | Tipo: Entidade |
-| + Exibir informações do paciente |
 | + Registrar paciente |
 | + Obter paciente pelo nome |
 
