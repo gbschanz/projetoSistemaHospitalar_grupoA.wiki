@@ -3,58 +3,25 @@
 
 ## Esquema de Mensagens
 
-| <p>**<< Mensagem >>** <p>Paciente | <p>**<< Mensagem >>** <p>Consulta | <p>**<< Mensagem >>** <p>Exame | <p>**<< Mensagem >>** <p>Prontuario |
-| ---------------- | ---------------- | ---------------- | ---------------- |
-| -id: int | -id: int | -id: int| -id: int |
-| -nome: string | -idPaciente: int| -idPaciente: int | -idPaciente: int|
-| -idade: int | -data: date | -tipoExame: string | -data: date | -data: date |
-| -sexo: string | -sintomas: string | -data: date | -diagnostico: string |
-| -telefone: string | -diagnostico: string | -resultado: string | -tratamento: string |
-| -endereco: string | -tratamento: string | -observacoes: string | -observacoes: string |
+| <p>**<< Mensagem >>** <p>Paciente | <p>**<< Mensagem >>** <p>Consulta | <p>**<< Mensagem >>** <p>Exame | <p>**<< Mensagem >>** <p>Prontuario | <p>**<< Mensagem >>** <p>Funcionario |
+| ---------------- | ---------------- | ---------------- | ---------------- | ---------------- |
+| -id: int | -id: int | -id: int| -id: int | -id: int |
+| -nome: string | -idPaciente: int| -idPaciente: int | -idPaciente: int | -nome: string |
+| -idade: int | -data: date | -tipoExame: string | -data: date | -data: date | -cargo: string |
+| -sexo: string | -sintomas: string | -data: date | -diagnostico: string | -departamento: string |
+| -telefone: string | -diagnostico: string | -resultado: string | -tratamento: string | -salario: float |
+| -endereco: string | -tratamento: string | -observacoes: string | -observacoes: string | -dataAdmissao: date |
 | | -observacoes: string | | -anamnese: string |
 
 
-
-| <p>**<< Mensagem >>** <p>Consulta |
+| <p>**<< Mensagem >>** <p>Funcionario |
 | ---------------- |
 | -id: int |
-| -idPaciente: int|
-| -data: date|
-| -sintomas: string |
-| -diagnostico: string |
-| -tratamento: string |
-| -observacoes: string |
-
-
-| <p>**<< Mensagem >>** <p>Exame |
-| ---------------- |
-| -id: int|
-| -idPaciente: int|
-| -tipoExame: string |
-| -data: date |
-| -resultado: string |
-| -observacoes: string |
-
-
-| <p>**<< Mensagem >>** <p>Prontuario|
-| ---------------- |
-| -id: int|
-| -idPaciente: int|
-| -data: date |
-| -diagnostico: string|
-| -tratamento: string|
-| -observacoes: string |
-| -anamnese: string |
-
-
-| <p>**<< Mensagem >>** <p>Funcionario|
-| ---------------- |
-| -id: int|
-| -nome: string|
-| -cargo: string|
-| -departamento: string|
-| -salario: number|
-| -dataAdmissao: string|
+| -nome: string |
+| -cargo: string |
+| -departamento: string |
+| -salario: number |
+| -dataAdmissao: string |
 
 
 | <p>**<< Mensagem >>** <p>Medicamento|
