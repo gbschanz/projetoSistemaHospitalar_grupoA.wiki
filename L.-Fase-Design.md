@@ -1,6 +1,3 @@
-![Diagrama_classe-Página-2 drawio](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/102989290/75fb87d5-6e92-46d0-9170-2c5e3bfd5d02)
-
-
 ## Esquema de Mensagens
 
 | <p>**<< Mensagem >>** <p>Paciente | <p>**<< Mensagem >>** <p>Consulta | <p>**<< Mensagem >>** <p>Exame | <p>**<< Mensagem >>** <p>Prontuario | <p>**<< Mensagem >>** <p>Funcionario |
