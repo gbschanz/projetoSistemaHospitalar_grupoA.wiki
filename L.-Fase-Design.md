@@ -1,7 +1,7 @@
 ![Diagrama_classe-Página-2 drawio](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/102989290/75fb87d5-6e92-46d0-9170-2c5e3bfd5d02)
 
 
-| **<<Interface ServicoExame>>** |
+| **<< Mensagem >>** |
 |------------------------|
 | + registrarExame(dadosExame: idExame) |
 | + exibirInformacoes(idExame: idExame) |
