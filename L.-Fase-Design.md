@@ -81,4 +81,4 @@
 - Política: Consultas não podem ser registradas para dias passados.
 - SLA: O registro da consulta deve ser concluído em menos de 5 segundos, a exibição das informações da consulta deve ser concluída em menos de 3 segundos
 
-##Diagrama UML dos Serviços
+## Diagrama UML dos Serviços
