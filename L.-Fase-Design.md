@@ -84,3 +84,21 @@
 
 
 ## Diagrama UML dos Serviços
+
+#### Paciente
+![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/57364626/66252114-9755-459c-b59a-8a008ead5091)
+
+#### Exame
+![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/57364626/937aa2b6-5905-4c15-868a-767f0c075b60)
+
+#### Consulta
+![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/57364626/03b612ba-6d10-4282-bceb-6a20d65a67d7)
+
+#### Prontuario
+![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/57364626/beb5de5f-4101-4681-baea-27b86aa01b26)
+
+#### Funcionario
+![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/57364626/b33ca5d4-a263-4286-8bb5-fbdf96094455)
+
+#### Relatorio
+![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/57364626/8ce32cd6-8508-4552-9328-a49250b565ba)
