@@ -5,7 +5,7 @@
 
 | <p>**<< Mensagem >>** <p>Paciente | <p>**<< Mensagem >>** <p>Consulta | <p>**<< Mensagem >>** <p>Exame | <p>**<< Mensagem >>** <p>Prontuario | <p>**<< Mensagem >>** <p>Funcionario |
 | ---------------- | ---------------- | ---------------- | ---------------- | ---------------- |
-| -id: int | -id: int | -id: int| -id: int | -id: int |
+| -idPaciente: int | -idConsulta: int | -idExame: int| -idProntuario: int | -idFuncionario: int |
 | -nome: string | -idPaciente: int| -idPaciente: int | -idPaciente: int | -nome: string |
 | -idade: int | -data: date | -tipoExame: string | -data: date | -data: date | -cargo: string |
 | -sexo: string | -sintomas: string | -data: date | -diagnostico: string | -departamento: string |
@@ -13,10 +13,11 @@
 | -endereco: string | -departamento: string | -observacoes: string | -observacoes: string | -dataAdmissao: date |
 | | -observacoes: string | -imagem: image | -anamnese: string |
 
-| <p>**<< Mensagem >>** <p>Medicamento|
-| ---------------- |
-| -idMedicamento: int|
-| -nomeMedicamento: string|
+| <p>**<< Mensagem >>** <p>Medicamento | <p>**<< Mensagem >>** <p>Relatorio|
+| ---------------- | ---------------- |
+| -idMedicamento: int | -idRelatorio: int |
+| -nomeMedicamento: string | -dataInicial: date |
+| |  -dataFim: date |
 
 ## Interfaces de Serviço
 | **<< Interface ServicoExame >>** |
