@@ -17,15 +17,6 @@
 | |  -dataFim: date |
 
 ## Interfaces de Serviço
-| **<< Interface ServicoExame >>** |
-|------------------------|
-| + registrarExame(exame: DadosExame) |
-| + exibirInformacoesExame(idExame: DadosExame) |
-
-| **<< Interface ServicoRelatorio >>** |
-|----------------------------|
-| + obterQuantidadeMedicamentos(quantidadeMedicamentos) |
-| + gerarEstatisticas(periodo: DadosEstatisticas) |
 
 | **<< Interface ServicoPaciente >>** |
 |---------------------------|
@@ -33,19 +24,33 @@
 | + obterPacientePeloNome(nome: DadosPacientes) |
 | + exibirInformaçõesPaciente(idPaciente: DadosPacientes) |
 
-| **<< Interface ServicoValidar >>** |
-|--------------------------|
-| + validarDados(DadosValidacao: valido) |
+| **<< Interface ServicoExame >>** |
+|------------------------|
+| + registrarExame(exame: DadosExame) |
+| + exibirInformacoesExame(idExame: DadosExame) |
+
+| **<< Interface ServicoConsulta >>** |
+|---------------------------|
+| + registrarConsulta(consulta: DadosConsulta) |
+| + exibirInformacoesConsulta(idConsulta: DadosConsulta) |
 
 | **<< Interface ServicoProntuario >>** |
 |------------------------------|
 | + registrarProntuario(prontuario: DadosProntuario) |
 | + exibirInformacoesProntuario(idProntuario: DadosProntuario) |
 
-| **<< Interface ServicoConsulta >>** |
-|---------------------------|
-| + registrarConsulta(consulta: DadosConsulta) |
-| + exibirInformacoesConsulta(idConsulta: DadosConsulta) |
+| **<< Interface ServicoRelatorio >>** |
+|----------------------------|
+| + obterQuantidadeMedicamentos(quantidadeMedicamentos) |
+| + gerarEstatisticas(periodo: DadosEstatisticas) |
+
+| **<< Interface ServicoValidar >>** |
+|--------------------------|
+| + validarDados(DadosValidacao: valido) |
+
+
+
+
 
 
 ## Políticas e SLA
