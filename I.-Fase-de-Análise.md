@@ -69,6 +69,11 @@ LISTA DE   CANDIDATAS DO SISTEMA
 | + Registrar prontuário |
 | + Exibir informações do prontuário |
 
+| **<< Serviço Funcionario>>** |
+| ---------------- |
+| Tipo: Entidade |
+| + Registrar funcionario |
+
 | **<< Serviço Relatório >>** |
 | ---------------- |
 | Tipo: Tarefa |
