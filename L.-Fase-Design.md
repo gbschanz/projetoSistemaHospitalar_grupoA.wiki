@@ -9,3 +9,13 @@
 | -sexo: string |
 | -telefone: string |
 | -endereco: string |
+
+| <p>**<< Mensagem >>** <p>Consulta |
+| ---------------- |
+| -id: int|
+| -idPaciente: int|
+| -data: date|
+| -sintomas: string |
+| -diagnostico: string |
+| -tratamento: string |
+| -observacoes: string |
