@@ -1,36 +1,7 @@
 ![Diagrama_classe-Página-2 drawio](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/102989290/75fb87d5-6e92-46d0-9170-2c5e3bfd5d02)
 
 
-| **<< Interface ServicoExame >>** |
-|------------------------|
-| + registrarExame(dadosExame: idExame) |
-| + exibirInformacoes(idExame: idExame) |
-
-| **<< Interface ServicoRelatorio >>** |
-|----------------------------|
-| + obterQuantidadeMedicamentos(quantidadeMedicamentos) |
-| + gerarEstatisticas(periodo: DadosEstatisticas) |
-
-| **<< Interface ServicoPaciente >>** |
-|---------------------------|
-| + inserirPaciente(DadosPacientes: IdPacientes) |
-| + obterPacientePeloNome(nome: DadosPacientes) |
-
-| **<< Interface ServicoValidar >>** |
-|--------------------------|
-| + validarDados(DadosValidacao: valido) |
-
-| **<< Interface ServicoProntuario >>** |
-|------------------------------|
-| + registrarProntuario(dadosProntuario: idProntuario) |
-| + exibirInformacoesProntuario(idProntuario: informacoesProntuario) |
-
-| **<< Interface ServicoConsulta >>** |
-|---------------------------|
-| + registrarConsulta(Consulta: DadosConsulta) |
-| + exibirInformacoesConsulta(idConsulta: DadosConsulta) |
-
-
+# Esquema de Mensagens
 
 | <p>**<< Mensagem >>** <p>Paciente |
 | ---------------- |
@@ -88,4 +59,35 @@
 | ---------------- |
 | -idMedicamento: int|
 | -nomeMedicamento: string|
+
+# Interfaces de Serviço
+| **<< Interface ServicoExame >>** |
+|------------------------|
+| + registrarExame(dadosExame: idExame) |
+| + exibirInformacoes(idExame: idExame) |
+
+| **<< Interface ServicoRelatorio >>** |
+|----------------------------|
+| + obterQuantidadeMedicamentos(quantidadeMedicamentos) |
+| + gerarEstatisticas(periodo: DadosEstatisticas) |
+
+| **<< Interface ServicoPaciente >>** |
+|---------------------------|
+| + inserirPaciente(DadosPacientes: IdPacientes) |
+| + obterPacientePeloNome(nome: DadosPacientes) |
+
+| **<< Interface ServicoValidar >>** |
+|--------------------------|
+| + validarDados(DadosValidacao: valido) |
+
+| **<< Interface ServicoProntuario >>** |
+|------------------------------|
+| + registrarProntuario(dadosProntuario: idProntuario) |
+| + exibirInformacoesProntuario(idProntuario: informacoesProntuario) |
+
+| **<< Interface ServicoConsulta >>** |
+|---------------------------|
+| + registrarConsulta(Consulta: DadosConsulta) |
+| + exibirInformacoesConsulta(idConsulta: DadosConsulta) |
+
 
