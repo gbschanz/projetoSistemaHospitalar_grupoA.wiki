@@ -3,9 +3,9 @@
 
 ## Esquema de Mensagens
 
-| <p>**<< Mensagem >>** <p>Paciente |
-| ---------------- |
-| -id: int |
+| <p>**<< Mensagem >>** <p>Paciente | <p>**<< Mensagem >>** <p>Consulta |
+| ---------------- | ---------------- |
+| -id: int | -id: int |
 | -nome: string |
 | -idade: int |
 | -sexo: string |
@@ -15,7 +15,7 @@
 
 | <p>**<< Mensagem >>** <p>Consulta |
 | ---------------- |
-| -id: int|
+| -id: int |
 | -idPaciente: int|
 | -data: date|
 | -sintomas: string |
