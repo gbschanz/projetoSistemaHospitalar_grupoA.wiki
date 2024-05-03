@@ -1,32 +1,32 @@
 ![Diagrama_classe-Página-2 drawio](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/102989290/75fb87d5-6e92-46d0-9170-2c5e3bfd5d02)
 
 
-| Interface ServicoExame |
+| **<<Interface ServicoExame>>** |
 |------------------------|
 | + registrarExame(dadosExame: idExame) |
 | | Input: idExame: integer |
 | | Output: resultadosExames: DadosExame |
 
-| Interface ServicoRelatorio |
+| **<<Interface ServicoRelatorio>>** |
 |----------------------------|
 | + obterQuantidadeMedicamentos(quantidadeMedicamentos) |
 | + gerarEstatisticas(periodo: DadosEstatisticas) |
 
-| Interface ServicoPaciente |
+| **<<Interface ServicoPaciente>>** |
 |---------------------------|
 | + inserirPaciente(DadosPacientes: IdPacientes) |
 | + obterPacientePeloNome(nome: DadosPacientes) |
 
-| Interface ServicoValidar |
+| **<<Interface ServicoValidar>>** |
 |--------------------------|
 | + validarDados(DadosValidacao: valido) |
 
-| Interface ServicoProntuario |
+| **<<Interface ServicoProntuario |
 |------------------------------|
 | + registrarProntuario(dadosProntuario: idProntuario) |
 | + exibirInformacoesProntuario(idProntuario: informacoesProntuario) |
 
-| Interface ServicoConsulta |
+| **<<Interface ServicoConsulta>>** |
 |---------------------------|
 | + registrarConsulta(Consulta: DadosConsulta) |
 | + exibirInformacoesConsulta(idConsulta: DadosConsulta) |
