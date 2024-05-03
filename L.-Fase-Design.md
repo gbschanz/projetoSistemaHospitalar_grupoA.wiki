@@ -6,11 +6,12 @@
 | <p>**<< Mensagem >>** <p>Paciente | <p>**<< Mensagem >>** <p>Consulta |
 | ---------------- | ---------------- |
 | -id: int | -id: int |
-| -nome: string |
-| -idade: int |
-| -sexo: string |
-| -telefone: string |
-| -endereco: string |
+| -nome: string | -idPaciente: int|
+| -idade: int | -data: date |
+| -sexo: string | -sintomas: string |
+| -telefone: string | -diagnostico: string |
+| -endereco: string | -tratamento: string |
+| | -observacoes: string |
 
 
 | <p>**<< Mensagem >>** <p>Consulta |
