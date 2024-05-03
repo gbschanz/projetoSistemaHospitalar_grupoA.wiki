@@ -3,14 +3,14 @@
 
 ## Esquema de Mensagens
 
-| <p>**<< Mensagem >>** <p>Paciente | <p>**<< Mensagem >>** <p>Consulta |
-| ---------------- | ---------------- |
-| -id: int | -id: int |
-| -nome: string | -idPaciente: int|
-| -idade: int | -data: date |
-| -sexo: string | -sintomas: string |
-| -telefone: string | -diagnostico: string |
-| -endereco: string | -tratamento: string |
+| <p>**<< Mensagem >>** <p>Paciente | <p>**<< Mensagem >>** <p>Consulta | <p>**<< Mensagem >>** <p>Exame |
+| ---------------- | ---------------- | ---------------- |
+| -id: int | -id: int | -id: int|
+| -nome: string | -idPaciente: int| -idPaciente: int|
+| -idade: int | -data: date | -tipoExame: string|
+| -sexo: string | -sintomas: string | -data: date |
+| -telefone: string | -diagnostico: string | -resultado: string |
+| -endereco: string | -tratamento: string | -observacoes: string |
 | | -observacoes: string |
 
 
@@ -25,12 +25,12 @@
 | -observacoes: string |
 
 
-| <p>**<< Mensagem >>** <p>Exame|
+| <p>**<< Mensagem >>** <p>Exame |
 | ---------------- |
 | -id: int|
 | -idPaciente: int|
-| -tipoExame: string|
-| -data: date|
+| -tipoExame: string |
+| -data: date |
 | -resultado: string |
 | -observacoes: string |
 
@@ -39,7 +39,7 @@
 | ---------------- |
 | -id: int|
 | -idPaciente: int|
-| -data: date|
+| -data: date |
 | -diagnostico: string|
 | -tratamento: string|
 | -observacoes: string |
