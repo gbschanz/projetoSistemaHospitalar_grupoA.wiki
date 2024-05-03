@@ -13,17 +13,6 @@
 | -endereco: string | -tratamento: string | -observacoes: string | -observacoes: string | -dataAdmissao: date |
 | | -observacoes: string | | -anamnese: string |
 
-
-| <p>**<< Mensagem >>** <p>Funcionario |
-| ---------------- |
-| -id: int |
-| -nome: string |
-| -cargo: string |
-| -departamento: string |
-| -salario: number |
-| -dataAdmissao: string |
-
-
 | <p>**<< Mensagem >>** <p>Medicamento|
 | ---------------- |
 | -idMedicamento: int|
