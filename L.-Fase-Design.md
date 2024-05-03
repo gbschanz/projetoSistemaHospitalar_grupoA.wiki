@@ -5,7 +5,7 @@
 
 | <p>**<< Mensagem >>** <p>Paciente | <p>**<< Mensagem >>** <p>Consulta |
 | ---------------- |
-| -id: int| | -id: int|
+| -id: int| -id: int|
 | -nome: string |
 | -idade: int |
 | -sexo: string |
