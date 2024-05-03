@@ -38,6 +38,10 @@
 | + registrarProntuario(prontuario: DadosProntuario) |
 | + exibirInformacoesProntuario(idProntuario: DadosProntuario) |
 
+| **<< Interface ServicoFuncionario >>** |
+|------------------------------|
+| + registrarFuncionario(funcionario: DadosFuncionario) |
+
 | **<< Interface ServicoRelatorio >>** |
 |----------------------------|
 | + obterQuantidadeMedicamentos(quantidadeMedicamentos) |
@@ -48,36 +52,35 @@
 | + validarDados(DadosValidacao: valido) |
 
 
-
-
-
-
 ## Políticas e SLA
-
-**Interface ServicoExame**
-- Política: Caso o exame possua imagem, ela deve estar no formato .jpeg
-- SLA: O processamento do registro não deve passar de 5 segundos.
-
-
-**Interface ServicoRelatorio**
-- Política: A data do relatorio solicitado não pode ser de dias futuros.
-- SLA: A geração do relatório não deve ultrapassar 10 segundos.
-
 
 **Interface ServicoPaciente**
 - Política: As primeiras letras do nome dos pacientes devem ser maiúsculas. O número do telefone deve ser composto apenas de números.
 - SLA: A inserção do paciente deve ser concluída em menos de 10 segundos, a obtenção das informações do paciente deve ser concluída em menos de 3 segundos.
 
-**Interface ServicoValidar**
-- Política: Os dados devem estar normalizados.
-- SLA: A validação dos dados deve ser concluída em menos de 1 segundo.
-
-**Interface ServicoProntuario**
-- Política: A anamnese deve estar completamente preenchiada.
-- SLA: O registro do prontuário deve ser concluído em menos de 5 segundos, a exibição das informações do prontuário deve ser concluída em menos de 3 segundos.
+**Interface ServicoExame**
+- Política: Caso o exame possua imagem, ela deve estar no formato .jpeg
+- SLA: O processamento do registro não deve passar de 5 segundos.
 
 **Interface ServicoConsulta**
 - Política: Consultas não podem ser registradas para dias passados.
 - SLA: O registro da consulta deve ser concluído em menos de 5 segundos, a exibição das informações da consulta deve ser concluída em menos de 3 segundos
+
+**Interface ServicoProntuario**
+- Política: A anamnese deve estar completamente preenchida.
+- SLA: O registro do prontuário deve ser concluído em menos de 5 segundos, a exibição das informações do prontuário deve ser concluída em menos de 3 segundos.
+
+**Interface ServicoFuncionario**
+- Política: O funcionário não pode estar associado a mais de um departamento.
+- SLA: O registro do funcionario deve ser concluído em menos de 5 segundos.
+
+**Interface ServicoRelatorio**
+- Política: A data do relatorio solicitado não pode ser de dias futuros.
+- SLA: A geração do relatório não deve ultrapassar 10 segundos.
+
+**Interface ServicoValidar**
+- Política: Os dados devem estar normalizados.
+- SLA: A validação dos dados deve ser concluída em menos de 1 segundo.
+
 
 ## Diagrama UML dos Serviços
