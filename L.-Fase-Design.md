@@ -22,7 +22,6 @@
 |---------------------------|
 | + inserirPaciente(paciente: DadosPaciente) |
 | + obterPacientePeloNome(nome: DadosPacientes) |
-| + exibirInformaçõesPaciente(idPaciente: DadosPacientes) |
 
 | **<< Interface ServicoExame >>** |
 |------------------------|
