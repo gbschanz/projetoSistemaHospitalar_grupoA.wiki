@@ -4,8 +4,7 @@
 | **<<Interface ServicoExame>>** |
 |------------------------|
 | + registrarExame(dadosExame: idExame) |
-| | Input: idExame: integer |
-| | Output: resultadosExames: DadosExame |
+| + exibirInformacoes(idExame: idExame) |
 
 | **<<Interface ServicoRelatorio>>** |
 |----------------------------|
