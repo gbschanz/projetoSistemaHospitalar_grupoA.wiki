@@ -32,3 +32,30 @@
 | -resultado: string |
 | -observacoes: string |
 
+
+| <p>**<< Mensagem >>** <p>Prontuario|
+| ---------------- |
+| -id: int|
+| -idPaciente: int|
+| -data: date|
+| -diagnostico: string|
+| -tratamento: string|
+| -observacoes: string |
+| -anamnese: string |
+
+
+| <p>**<< Mensagem >>** <p>Funcionario|
+| ---------------- |
+| -id: int|
+| -nome: string|
+| -cargo: string|
+| -departamento: string|
+| -salario: number|
+| -dataAdmissao: string|
+
+
+| <p>**<< Mensagem >>** <p>Medicamento|
+| ---------------- |
+| -idMedicamento: int|
+| -nomeMedicamento: string|
+
