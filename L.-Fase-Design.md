@@ -1,4 +1,3 @@
-![Diagrama_classe drawio](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/102989290/dc94c4c0-799b-4e4a-910c-7782b96fa5b4)
 ![Diagrama_classe-Página-2 drawio](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/102989290/75fb87d5-6e92-46d0-9170-2c5e3bfd5d02)
 
 
