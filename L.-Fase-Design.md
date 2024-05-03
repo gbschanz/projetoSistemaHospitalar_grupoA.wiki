@@ -44,7 +44,7 @@
 
 | **<< Interface ServicoRelatorio >>** |
 |----------------------------|
-| + obterQuantidadeMedicamentos(quantidadeMedicamentos) |
+| + obterQuantidadeMedicamentos(idMedicamento: quantidadeMedicamentos) |
 | + gerarEstatisticas(periodo: DadosEstatisticas) |
 
 | **<< Interface ServicoValidar >>** |
