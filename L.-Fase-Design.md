@@ -21,7 +21,7 @@
 | **<< Interface ServicoPaciente >>** |
 |---------------------------|
 | + inserirPaciente(paciente: DadosPaciente) |
-| + obterPacientePeloNome(nome: DadosPacientes) |
+| + obterPacientePeloNome(nome: DadosPaciente) |
 
 | **<< Interface ServicoExame >>** |
 |------------------------|
