@@ -87,8 +87,7 @@
 
 | Fase          | Riscos                                                           |
 |---------------|------------------------------------------------------------------|
-| Análise       | - Desafio no Treinamento Específico para a Equipe médica                |
-|               | - Dependência Excessiva de Membros da Equipe de desenvolvimento                    |
+| Análise       | - Dependência Excessiva de Membros da Equipe de desenvolvimento |               
 | Design        | - Mudanças Propostas nos Requisitos Demandam Grande Retrabalho   |
 |               | - Risco de Divergência de Opiniões                                |
 |               | - Estimativas de Tempo e Recursos Imprecisas                     |
@@ -96,4 +95,5 @@
 |               | - Desempenho Insuficiente do Banco de Dados                      |
 |               | - Dificuldade de Compreensão dos Clientes sobre o Impacto das Mudanças nos Requisitos |
 |               | - Disponibilidade do Sistema Online                               |
+|               | - Desafio no Treinamento Específico para a Equipe médica |
 
