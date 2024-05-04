@@ -37,13 +37,13 @@
 |----|------------------------------------------------------------------|---------------|---------|-------------|
 | 1  | Mudanças Propostas nos Requisitos Demandam Grande Retrabalho     | Alta          | Alto    | Alta        |
 | 2  | Complexidade na Integração do Sistema                           | Alta          | Alto    | Alta        |
-| 3  | Desafio no Treinamento da equipe médica                 | Média         | Alto    | Média-Alta  |
-| 4  | Dependência Excessiva de Membros da Equipe                      | Média         | Alto    | Média-Alta  |
-| 5  | Estimativas de Tempo e Recursos Imprecisas                      | Média         | Alto    | Média-Alta  |
-| 6  | Desempenho Insuficiente do Banco de Dados                       | Média         | Alto    | Média-Alta  |
+| 3  | Desafio no Treinamento da equipe médica                 | Média         | Alto    | Alto  |
+| 4  | Dependência Excessiva de Membros da Equipe                      | Média         | Alto    | Média  |
+| 5  | Estimativas de Tempo e Recursos Imprecisas                      | Média         | Alto    | Média  |
+| 6  | Desempenho Insuficiente do Banco de Dados                       | Média         | Alto    | Média  |
 | 7  | Dificuldade de Compreensão dos Clientes sobre o Impacto das Mudanças nos Requisitos | Média         | Médio   | Média       |
-| 8  | Disponibilidade do Sistema Online                               | Baixa         | Alto    | Baixa-Média |
-| 9  | Risco de Divergência de Opiniões                                | Baixa         | Médio   | Baixa-Média |
+| 8  | Disponibilidade do Sistema Online                               | Baixa         | Alto    | Baixa |
+| 9  | Risco de Divergência de Opiniões                                | Baixa         | Médio   | Baixa |
 
 
 
