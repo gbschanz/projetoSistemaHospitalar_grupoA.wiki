@@ -54,26 +54,33 @@
 
 ## Políticas e SLA
 
+Interface ServicoPaciente
 
 1. **Política: O atendente, enfermeiro e o médico podem cadastrar um paciente.**
    - **SLA de Desempenho:** O registro de um novo paciente deve ser concluído em menos de 5 segundos em 95% das vezes.
    - **SLA de Disponibilidade:** O sistema deve estar disponível 99.95% do tempo durante o horário de operação da clínica ou hospital.
 
+Interface ServicoExame
 2. **Política: O exame deve ser acessado apenas pelo médico e enfermeiro.**
    - **SLA de Segurança:** Acesso ao registro de exames deve requerer autenticação de dois fatores para médicos e enfermeiros, com auditorias de acesso realizadas mensalmente.
 
+Interface ServicoConsulta
 3. **Política: Consultas não podem ser atualizadas por alguém fora da administração.**
    - **SLA de Segurança:** Registros de alteração em consultas devem ser auditados, e o sistema deve alertar administradores sobre tentativas não autorizadas de modificação.
 
+Interface ServicoProntuario
 4. **Política: Apenas o médico pode fazer o prontuário.**
    - **SLA de Segurança:** Criação e alteração de prontuários só podem ser realizadas por médicos autenticados, com registros detalhados de todas as entradas e alterações.
 
+Interface ServicoFuncionario
 5. **Política: O funcionário administrativo é o único que pode fazer o cadastro de médico ou enfermeiro no sistema.**
    - **SLA de Segurança:** Cadastros e alterações nos perfis de médicos e enfermeiros devem ser realizados apenas por administradores autenticados, com logs de todas as atividades registradas.
 
+Interface ServicoRelatorio
 6. **Política: A data do relatório e o médico que expede.**
    - **SLA de Confiabilidade:** Relatórios médicos devem sempre incluir a data exata e o nome do médico responsável, sendo verificados automaticamente pelo sistema para garantir a precisão.
 
+Interface ServicoValidar
 7. **Política: Os dados devem estar normalizados.**
    - **SLA de Manutenção:** Revisões regulares da base de dados devem ser realizadas trimestralmente para garantir a normalização e correção de quaisquer inconsistências.
 
