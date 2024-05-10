@@ -87,19 +87,19 @@ Interface ServicoValidar
 ## Diagrama UML dos Serviços
 
 #### Paciente
-![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/57364626/66252114-9755-459c-b59a-8a008ead5091)
+![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/57364626/8df8f543-360c-4653-a7a9-4ada8aecd955)
 
 #### Exame
-![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/57364626/937aa2b6-5905-4c15-868a-767f0c075b60)
+![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/57364626/89087fed-6ffc-4326-95fb-3eb4a652aa0e)
 
 #### Consulta
-![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/57364626/03b612ba-6d10-4282-bceb-6a20d65a67d7)
+![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/57364626/5849fb4f-e2c0-4dd1-b85a-59bc8ca32cdb)
 
 #### Prontuario
-![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/57364626/beb5de5f-4101-4681-baea-27b86aa01b26)
+![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/57364626/8eeb0e31-d1c9-4e2c-b995-8579c0c7e2b9)
 
 #### Funcionario
-![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/57364626/b33ca5d4-a263-4286-8bb5-fbdf96094455)
+![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/57364626/c4cb67d0-e714-442f-85b6-bb6c7021b04f)
 
 #### Relatorio
-![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/57364626/8ce32cd6-8508-4552-9328-a49250b565ba)
+![image](https://github.com/gbschanz/projetoSistemaHospitalar_grupoA/assets/57364626/efa7dce7-f4c9-4b55-a09b-2a7d0bfa1f96)
