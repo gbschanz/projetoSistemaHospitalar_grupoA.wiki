@@ -21,22 +21,22 @@
 | **<< Interface ServicoPaciente >>** |
 |---------------------------|
 | + inserirPaciente(paciente: DadosPaciente) |
-| + obterPacientePeloNome(nome: DadosPaciente) |
+| + obterPacientePeloNome(nome: String) |
 
 | **<< Interface ServicoExame >>** |
 |------------------------|
 | + registrarExame(exame: DadosExame) |
-| + exibirInformacoesExame(idExame: DadosExame) |
+| + exibirInformacoesExame(idExame: String) |
 
 | **<< Interface ServicoConsulta >>** |
 |---------------------------|
 | + registrarConsulta(consulta: DadosConsulta) |
-| + exibirInformacoesConsulta(idConsulta: DadosConsulta) |
+| + exibirInformacoesConsulta(idConsulta: String) |
 
 | **<< Interface ServicoProntuario >>** |
 |------------------------------|
 | + registrarProntuario(prontuario: DadosProntuario) |
-| + exibirInformacoesProntuario(idProntuario: DadosProntuario) |
+| + exibirInformacoesProntuario(idProntuario: String) |
 
 | **<< Interface ServicoFuncionario >>** |
 |------------------------------|
@@ -55,27 +55,27 @@
 ## Políticas e SLA
 
 **Interface ServicoPaciente**
-- Política: As primeiras letras do nome dos pacientes devem ser maiúsculas. O número do telefone deve ser composto apenas de números.
+- Política: O atendente, enfermeiro e o  medico podem Cadastrar um paciente.
 - SLA: A inserção do paciente deve ser concluída em menos de 10 segundos, a obtenção das informações do paciente deve ser concluída em menos de 3 segundos.
 
 **Interface ServicoExame**
-- Política: Caso o exame possua imagem, ela deve estar no formato .jpeg
+- Política: O exame tem que ser acessado apenas pelo medico e Enfermeiro
 - SLA: O processamento do registro não deve passar de 5 segundos.
 
 **Interface ServicoConsulta**
-- Política: Consultas não podem ser registradas para dias passados.
+- Política: Consultas não podem ser atualizadas por alguém fora da administração.
 - SLA: O registro da consulta deve ser concluído em menos de 5 segundos, a exibição das informações da consulta deve ser concluída em menos de 3 segundos
 
 **Interface ServicoProntuario**
-- Política: A anamnese deve estar completamente preenchida.
+- Política:Apenas o medico pode fazer o Prontuario
 - SLA: O registro do prontuário deve ser concluído em menos de 5 segundos, a exibição das informações do prontuário deve ser concluída em menos de 3 segundos.
 
 **Interface ServicoFuncionario**
-- Política: O funcionário não pode estar associado a mais de um departamento.
+- Política: O funcionário Administrativo e o único que pode fazer o cadastro de medico ou enfermeiro no sistema.
 - SLA: O registro do funcionario deve ser concluído em menos de 5 segundos.
 
 **Interface ServicoRelatorio**
-- Política: A data do relatorio solicitado não pode ser de dias futuros.
+- Política: A data do relatorio e o medico que expede.
 - SLA: A geração do relatório não deve ultrapassar 10 segundos.
 
 **Interface ServicoValidar**
