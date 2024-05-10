@@ -21,22 +21,22 @@
 | **<< Interface ServicoPaciente >>** |
 |---------------------------|
 | + inserirPaciente(paciente: DadosPaciente) |
-| + obterPacientePeloNome(nome: String) |
+| + obterPacientePeloNome(nome: string: DadosPaciente) |
 
 | **<< Interface ServicoExame >>** |
 |------------------------|
 | + registrarExame(exame: DadosExame) |
-| + exibirInformacoesExame(idExame: String) |
+| + exibirInformacoesExame(idExame: int: DadosExame) |
 
 | **<< Interface ServicoConsulta >>** |
 |---------------------------|
 | + registrarConsulta(consulta: DadosConsulta) |
-| + exibirInformacoesConsulta(idConsulta: String) |
+| + exibirInformacoesConsulta(idConsulta: int: DadosConsulta) |
 
 | **<< Interface ServicoProntuario >>** |
 |------------------------------|
 | + registrarProntuario(prontuario: DadosProntuario) |
-| + exibirInformacoesProntuario(idProntuario: String) |
+| + exibirInformacoesProntuario(idProntuario: string: DadosProntuario) |
 
 | **<< Interface ServicoFuncionario >>** |
 |------------------------------|
@@ -44,7 +44,7 @@
 
 | **<< Interface ServicoRelatorio >>** |
 |----------------------------|
-| + obterQuantidadeMedicamentos(idMedicamento: quantidadeMedicamentos) |
+| + obterQuantidadeMedicamentos(idMedicamento: int: quantidadeMedicamentos) |
 | + gerarEstatisticas(periodo: DadosEstatisticas) |
 
 | **<< Interface ServicoValidar >>** |
