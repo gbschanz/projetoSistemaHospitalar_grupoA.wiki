@@ -21,22 +21,22 @@
 | **<< Interface ServicoPaciente >>** |
 |---------------------------|
 | + inserirPaciente(paciente: DadosPaciente) |
-| + obterPacientePeloNome(nome: string : String) |
+| + obterPacientePeloNome(nome: String) |
 
 | **<< Interface ServicoExame >>** |
 |------------------------|
 | + registrarExame(exame: DadosExame) |
-| + exibirInformacoesExame(idExame: int : String) |
+| + exibirInformacoesExame(idExame: String) |
 
 | **<< Interface ServicoConsulta >>** |
 |---------------------------|
 | + registrarConsulta(consulta: DadosConsulta) |
-| + exibirInformacoesConsulta(idConsulta: int : String) |
+| + exibirInformacoesConsulta(idConsulta: String) |
 
 | **<< Interface ServicoProntuario >>** |
 |------------------------------|
 | + registrarProntuario(prontuario: DadosProntuario) |
-| + exibirInformacoesProntuario(idProntuario: int : String) |
+| + exibirInformacoesProntuario(idProntuario: String) |
 
 | **<< Interface ServicoFuncionario >>** |
 |------------------------------|
@@ -44,7 +44,7 @@
 
 | **<< Interface ServicoRelatorio >>** |
 |----------------------------|
-| + obterQuantidadeMedicamentos(idMedicamento: int : quantidadeMedicamentos) |
+| + obterQuantidadeMedicamentos(idMedicamento: quantidadeMedicamentos) |
 | + gerarEstatisticas(periodo: DadosEstatisticas) |
 
 | **<< Interface ServicoValidar >>** |
@@ -54,34 +54,28 @@
 
 ## Políticas e SLA
 
-**Interface ServicoPaciente**
-- Política: O atendente, enfermeiro e o  medico podem Cadastrar um paciente.
-- SLA: A inserção do paciente deve ser concluída em menos de 10 segundos, a obtenção das informações do paciente deve ser concluída em menos de 3 segundos.
 
-**Interface ServicoExame**
-- Política: O exame tem que ser acessado apenas pelo medico e Enfermeiro
-- SLA: O processamento do registro não deve passar de 5 segundos.
+1. **Política: O atendente, enfermeiro e o médico podem cadastrar um paciente.**
+   - **SLA de Desempenho:** O registro de um novo paciente deve ser concluído em menos de 5 segundos em 95% das vezes.
+   - **SLA de Disponibilidade:** O sistema deve estar disponível 99.95% do tempo durante o horário de operação da clínica ou hospital.
 
-**Interface ServicoConsulta**
-- Política: Consultas não podem ser atualizadas por alguém fora da administração.
-- SLA: O registro da consulta deve ser concluído em menos de 5 segundos, a exibição das informações da consulta deve ser concluída em menos de 3 segundos
+2. **Política: O exame deve ser acessado apenas pelo médico e enfermeiro.**
+   - **SLA de Segurança:** Acesso ao registro de exames deve requerer autenticação de dois fatores para médicos e enfermeiros, com auditorias de acesso realizadas mensalmente.
 
-**Interface ServicoProntuario**
-- Política:Apenas o medico pode fazer o Prontuario
-- SLA: O registro do prontuário deve ser concluído em menos de 5 segundos, a exibição das informações do prontuário deve ser concluída em menos de 3 segundos.
+3. **Política: Consultas não podem ser atualizadas por alguém fora da administração.**
+   - **SLA de Segurança:** Registros de alteração em consultas devem ser auditados, e o sistema deve alertar administradores sobre tentativas não autorizadas de modificação.
 
-**Interface ServicoFuncionario**
-- Política: O funcionário Administrativo e o único que pode fazer o cadastro de medico ou enfermeiro no sistema.
-- SLA: O registro do funcionario deve ser concluído em menos de 5 segundos.
+4. **Política: Apenas o médico pode fazer o prontuário.**
+   - **SLA de Segurança:** Criação e alteração de prontuários só podem ser realizadas por médicos autenticados, com registros detalhados de todas as entradas e alterações.
 
-**Interface ServicoRelatorio**
-- Política: A data do relatorio e o medico que expede.
-- SLA: A geração do relatório não deve ultrapassar 10 segundos.
+5. **Política: O funcionário administrativo é o único que pode fazer o cadastro de médico ou enfermeiro no sistema.**
+   - **SLA de Segurança:** Cadastros e alterações nos perfis de médicos e enfermeiros devem ser realizados apenas por administradores autenticados, com logs de todas as atividades registradas.
 
-**Interface ServicoValidar**
-- Política: Os dados devem estar normalizados.
-- SLA: A validação dos dados deve ser concluída em menos de 1 segundo.
+6. **Política: A data do relatório e o médico que expede.**
+   - **SLA de Confiabilidade:** Relatórios médicos devem sempre incluir a data exata e o nome do médico responsável, sendo verificados automaticamente pelo sistema para garantir a precisão.
 
+7. **Política: Os dados devem estar normalizados.**
+   - **SLA de Manutenção:** Revisões regulares da base de dados devem ser realizadas trimestralmente para garantir a normalização e correção de quaisquer inconsistências.
 
 ## Diagrama UML dos Serviços
 
