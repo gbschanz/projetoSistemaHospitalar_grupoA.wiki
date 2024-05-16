@@ -47,3 +47,6 @@
    - **Descrição:** Medir a eficiência operacional do hospital ou clínica após a implementação do sistema MedTech.
    - **Indicador de Sucesso:** Aumento de pelo menos 15% na eficiência operacional, medido pela redução de processos manuais e aumento na produtividade.
 
+### Resumo
+
+Ao definir métricas claras para o Serviço Relatório, como tempo de resposta, taxa de erros e disponibilidade, é possível garantir a qualidade do serviço e reagir rapidamente a problemas. Essas métricas permitem o monitoramento contínuo do desempenho e a tomada de ações corretivas eficazes. Além disso, as métricas de negócio ajudam a avaliar o sucesso global do projeto, focando na satisfação do usuário, eficiência operacional, acuracidade dos dados e melhorias no atendimento ao paciente.
