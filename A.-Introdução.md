@@ -49,6 +49,7 @@ As técnicas de reuso que serão implementadas no projeto incluem:
 2. **APIs e Serviços Web**: Integração com APIs e serviços web existentes para funcionalidades como autenticação, armazenamento seguro de dados e integração com sistemas de prontuário eletrônico.
 3. **Design Patterns**: Aplicação de padrões de projeto como MVC (Model-View-Controller) para organizar o código e garantir a separação de responsabilidades, facilitando a manutenção e evolução do sistema.
 
-### Referências
-- Organização Mundial da Saúde (OMS), 2019. Relatório sobre o avanço tecnológico no setor da saúde.
-- Healthcare Information and Management Systems Society (HIMSS), 2020. Digital Transformation in Healthcare: A Global Perspective.
+Referências
+Organização Mundial da Saúde (OMS). (2019). Relatório sobre o avanço tecnológico no setor da saúde. Recuperado de https://www.who.int/publications-detail/digital-technologies-advancing-health
+
+Healthcare Information and Management Systems Society (HIMSS). (2020). Digital Transformation in Healthcare: A Global Perspective. Recuperado de https://www.himss.org/resources/digital-transformation-healthcare-global-perspective
