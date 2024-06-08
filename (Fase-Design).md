@@ -1,4 +1,4 @@
-Claro! Aqui está a formatação para um arquivo README.md para o GitHub, incluindo os esquemas de mensagens, interfaces dos serviços, políticas e SLAs, e diagramas UML:
+
 
 ```markdown
 # Engenharia de Software Orientada a Serviço - Fase Design
@@ -290,4 +290,3 @@ interface ServicoRelatorio {
 ```
 ```
 
-Cole este conteúdo no arquivo README.md do seu repositório GitHub. Isso permitirá que qualquer pessoa veja a especificação dos esquemas de mensagens, interfaces dos serviços, políticas e SLAs, e os diagramas UML dos serviços.
