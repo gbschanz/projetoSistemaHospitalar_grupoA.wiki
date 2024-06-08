@@ -8,7 +8,7 @@
 ### Esquema de Mensagens
 
 **Paciente**
-```plaintext
+
 Mensagem: DadosPaciente
 - idPaciente: int
 - nome: string
